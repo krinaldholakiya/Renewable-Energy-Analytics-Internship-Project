@@ -1,0 +1,1201 @@
+OpportunityID,AccountID,OpportunityName,Stage,AmountINR,ProbabilityPct,ExpectedCloseDate,Owner,Source,CreatedDate
+OPP00001,ACC0449,Renewable Project 0001,Negotiation,1822138,0,2026-06-10,Kabir Singh,LinkedIn,2026-06-17
+OPP00002,ACC0388,Renewable Project 0002,Qualification,16711475,20,2026-08-07,Diya Patel,Cold Call,2026-03-29
+OPP00003,ACC0104,Renewable Project 0003,Qualification,10655945,20,2026-06-10,Diya Patel,Partner,2025-04-30
+OPP00004,ACC0483,Renewable Project 0004,Qualification,10962332,10,2026-12-07,Aarav Shah,Partner,2026-11-28
+OPP00005,ACC0224,Renewable Project 0005,Qualification,10867139,80,2026-05-11,Diya Patel,Partner,2025-07-30
+OPP00006,ACC0320,Renewable Project 0006,Prospecting,22207919,80,2026-07-11,Aarav Shah,Referral,2026-08-21
+OPP00007,ACC0362,Renewable Project 0007,Closed Lost,17253472,0,2026-03-20,Rohan Mehta,Cold Call,2026-05-16
+OPP00008,ACC0354,Renewable Project 0008,Qualification,13655288,80,2026-12-18,Rohan Mehta,Cold Call,2025-04-04
+OPP00009,ACC0491,Renewable Project 0009,Closed Won,13718899,100,2026-08-31,Rohan Mehta,Partner,2026-06-07
+OPP00010,ACC0473,Renewable Project 0010,Closed Won,23881094,100,2026-02-04,Diya Patel,Partner,2026-04-02
+OPP00011,ACC0010,Renewable Project 0011,Closed Lost,24876669,0,2026-02-16,Diya Patel,Website,2025-02-26
+OPP00012,ACC0405,Renewable Project 0012,Prospecting,23521506,40,2026-02-13,Aarav Shah,Website,2026-04-10
+OPP00013,ACC0384,Renewable Project 0013,Closed Won,20400523,100,2026-02-17,Ananya Rao,LinkedIn,2025-05-16
+OPP00014,ACC0302,Renewable Project 0014,Proposal,17577458,0,2026-08-10,Aarav Shah,LinkedIn,2026-06-10
+OPP00015,ACC0231,Renewable Project 0015,Negotiation,7251837,20,2026-02-19,Rohan Mehta,Cold Call,2026-03-02
+OPP00016,ACC0219,Renewable Project 0016,Negotiation,3747831,20,2026-07-10,Aarav Shah,Cold Call,2026-04-13
+OPP00017,ACC0411,Renewable Project 0017,Closed Won,3098439,100,2026-03-08,Ananya Rao,Referral,2026-08-01
+OPP00018,ACC0066,Renewable Project 0018,Qualification,23005322,10,2026-10-12,Diya Patel,Referral,2025-03-01
+OPP00019,ACC0425,Renewable Project 0019,Closed Won,14148624,100,2026-01-31,Aarav Shah,Website,2026-07-27
+OPP00020,ACC0112,Renewable Project 0020,Proposal,13359161,20,2026-10-28,Rohan Mehta,LinkedIn,2026-04-19
+OPP00021,ACC0013,Renewable Project 0021,Closed Won,8583920,100,2026-10-15,Rohan Mehta,Website,2026-11-20
+OPP00022,ACC0393,Renewable Project 0022,Closed Lost,2271835,0,2026-10-15,Diya Patel,Website,2025-11-12
+OPP00023,ACC0500,Renewable Project 0023,Qualification,6677095,80,2026-06-18,Aarav Shah,LinkedIn,2025-01-23
+OPP00024,ACC0420,Renewable Project 0024,Closed Lost,23105375,0,2026-12-10,Ananya Rao,Referral,2026-02-10
+OPP00025,ACC0086,Renewable Project 0025,Prospecting,13901877,0,2026-03-04,Diya Patel,LinkedIn,2025-09-18
+OPP00026,ACC0234,Renewable Project 0026,Prospecting,3781674,0,2026-07-30,Aarav Shah,Partner,2025-01-04
+OPP00027,ACC0090,Renewable Project 0027,Prospecting,24363518,60,2026-07-01,Kabir Singh,Partner,2025-08-12
+OPP00028,ACC0314,Renewable Project 0028,Proposal,6532827,0,2026-12-07,Rohan Mehta,Partner,2026-08-16
+OPP00029,ACC0054,Renewable Project 0029,Negotiation,8989287,10,2026-08-05,Ananya Rao,Cold Call,2025-03-16
+OPP00030,ACC0012,Renewable Project 0030,Prospecting,23819782,80,2026-01-27,Ananya Rao,Referral,2025-02-16
+OPP00031,ACC0209,Renewable Project 0031,Prospecting,15137660,10,2026-05-28,Ananya Rao,Referral,2026-03-10
+OPP00032,ACC0462,Renewable Project 0032,Closed Lost,6271656,0,2026-11-04,Rohan Mehta,Cold Call,2025-12-19
+OPP00033,ACC0014,Renewable Project 0033,Closed Won,6769585,100,2026-06-09,Aarav Shah,Website,2025-03-07
+OPP00034,ACC0121,Renewable Project 0034,Closed Won,8382162,100,2026-06-30,Diya Patel,Partner,2026-07-09
+OPP00035,ACC0418,Renewable Project 0035,Closed Won,19453321,100,2026-02-23,Aarav Shah,Partner,2025-03-03
+OPP00036,ACC0437,Renewable Project 0036,Closed Won,21838887,100,2026-10-23,Diya Patel,Website,2025-03-12
+OPP00037,ACC0377,Renewable Project 0037,Prospecting,9742989,10,2026-09-17,Ananya Rao,LinkedIn,2026-04-29
+OPP00038,ACC0020,Renewable Project 0038,Proposal,23481093,60,2026-04-19,Aarav Shah,LinkedIn,2025-02-02
+OPP00039,ACC0075,Renewable Project 0039,Closed Won,24575097,100,2026-03-21,Ananya Rao,Referral,2025-10-21
+OPP00040,ACC0400,Renewable Project 0040,Qualification,5305769,0,2026-12-03,Kabir Singh,Cold Call,2026-02-23
+OPP00041,ACC0243,Renewable Project 0041,Negotiation,16863311,80,2026-09-04,Ananya Rao,Referral,2025-07-04
+OPP00042,ACC0223,Renewable Project 0042,Prospecting,23088482,60,2026-04-25,Ananya Rao,LinkedIn,2025-05-19
+OPP00043,ACC0070,Renewable Project 0043,Qualification,22602023,0,2026-02-25,Diya Patel,Website,2026-10-19
+OPP00044,ACC0312,Renewable Project 0044,Negotiation,21329044,20,2026-06-29,Kabir Singh,Referral,2026-10-24
+OPP00045,ACC0211,Renewable Project 0045,Negotiation,23536978,0,2026-10-12,Ananya Rao,Partner,2026-03-07
+OPP00046,ACC0101,Renewable Project 0046,Negotiation,17571242,20,2026-07-08,Ananya Rao,Partner,2026-01-19
+OPP00047,ACC0186,Renewable Project 0047,Negotiation,4192863,80,2026-02-28,Kabir Singh,Website,2026-01-27
+OPP00048,ACC0132,Renewable Project 0048,Prospecting,12946688,80,2026-05-23,Kabir Singh,LinkedIn,2026-04-05
+OPP00049,ACC0111,Renewable Project 0049,Prospecting,6493490,60,2026-10-21,Aarav Shah,Partner,2026-01-22
+OPP00050,ACC0381,Renewable Project 0050,Closed Won,6734427,100,2026-04-26,Diya Patel,Partner,2026-01-20
+OPP00051,ACC0132,Renewable Project 0051,Negotiation,24248568,80,2026-08-08,Kabir Singh,Cold Call,2025-03-24
+OPP00052,ACC0020,Renewable Project 0052,Prospecting,21499305,20,2026-10-15,Kabir Singh,Referral,2026-12-01
+OPP00053,ACC0394,Renewable Project 0053,Closed Won,17295665,100,2026-11-15,Rohan Mehta,LinkedIn,2026-11-09
+OPP00054,ACC0024,Renewable Project 0054,Qualification,19877990,0,2026-11-11,Kabir Singh,Referral,2026-07-07
+OPP00055,ACC0227,Renewable Project 0055,Proposal,7870958,10,2026-12-12,Diya Patel,LinkedIn,2025-05-17
+OPP00056,ACC0154,Renewable Project 0056,Prospecting,22610497,40,2026-11-26,Ananya Rao,Partner,2026-11-01
+OPP00057,ACC0293,Renewable Project 0057,Closed Won,21457891,100,2026-10-13,Ananya Rao,Cold Call,2025-12-23
+OPP00058,ACC0230,Renewable Project 0058,Negotiation,12813926,100,2026-01-14,Ananya Rao,Referral,2025-05-02
+OPP00059,ACC0469,Renewable Project 0059,Qualification,6168806,10,2026-11-08,Ananya Rao,Partner,2025-07-02
+OPP00060,ACC0310,Renewable Project 0060,Closed Won,8763199,100,2026-12-03,Rohan Mehta,LinkedIn,2026-07-05
+OPP00061,ACC0488,Renewable Project 0061,Proposal,15522118,80,2026-12-22,Kabir Singh,Referral,2026-02-07
+OPP00062,ACC0359,Renewable Project 0062,Qualification,23849471,40,2026-05-17,Ananya Rao,Referral,2026-06-26
+OPP00063,ACC0405,Renewable Project 0063,Prospecting,11236741,40,2026-01-15,Aarav Shah,Partner,2025-05-11
+OPP00064,ACC0202,Renewable Project 0064,Qualification,13606632,80,2026-04-03,Ananya Rao,Referral,2025-08-17
+OPP00065,ACC0038,Renewable Project 0065,Prospecting,13776593,80,2026-05-20,Kabir Singh,Cold Call,2025-01-04
+OPP00066,ACC0430,Renewable Project 0066,Negotiation,21488429,20,2026-12-26,Ananya Rao,Cold Call,2025-01-24
+OPP00067,ACC0260,Renewable Project 0067,Closed Won,11935762,100,2026-06-08,Rohan Mehta,Partner,2025-11-02
+OPP00068,ACC0188,Renewable Project 0068,Negotiation,9847076,60,2026-06-23,Diya Patel,LinkedIn,2026-04-20
+OPP00069,ACC0057,Renewable Project 0069,Qualification,1410152,80,2026-06-29,Diya Patel,Partner,2026-11-21
+OPP00070,ACC0429,Renewable Project 0070,Prospecting,16401379,60,2026-01-04,Kabir Singh,Cold Call,2026-07-12
+OPP00071,ACC0020,Renewable Project 0071,Qualification,12379712,80,2026-04-03,Diya Patel,Website,2026-03-11
+OPP00072,ACC0273,Renewable Project 0072,Proposal,9622275,20,2026-03-15,Diya Patel,Website,2026-06-29
+OPP00073,ACC0119,Renewable Project 0073,Closed Won,11861861,100,2026-10-17,Aarav Shah,Referral,2026-01-24
+OPP00074,ACC0071,Renewable Project 0074,Qualification,6555236,10,2026-12-03,Kabir Singh,Referral,2025-08-24
+OPP00075,ACC0004,Renewable Project 0075,Closed Won,2615885,100,2026-07-25,Kabir Singh,Website,2025-09-11
+OPP00076,ACC0221,Renewable Project 0076,Closed Won,6445196,100,2026-02-05,Diya Patel,Cold Call,2026-04-17
+OPP00077,ACC0014,Renewable Project 0077,Proposal,1130096,20,2026-03-14,Diya Patel,Referral,2025-12-21
+OPP00078,ACC0003,Renewable Project 0078,Closed Won,10839948,100,2026-11-21,Diya Patel,Partner,2025-06-08
+OPP00079,ACC0216,Renewable Project 0079,Negotiation,2964766,60,2026-01-16,Rohan Mehta,Partner,2025-10-10
+OPP00080,ACC0229,Renewable Project 0080,Negotiation,19951753,0,2026-02-16,Ananya Rao,Cold Call,2025-07-13
+OPP00081,ACC0336,Renewable Project 0081,Proposal,13422985,0,2026-09-29,Rohan Mehta,Referral,2025-04-26
+OPP00082,ACC0186,Renewable Project 0082,Proposal,18619389,0,2026-04-21,Kabir Singh,Partner,2025-02-02
+OPP00083,ACC0055,Renewable Project 0083,Qualification,10265667,80,2026-07-12,Aarav Shah,Referral,2026-11-08
+OPP00084,ACC0500,Renewable Project 0084,Qualification,18101693,0,2026-08-03,Ananya Rao,Referral,2026-03-06
+OPP00085,ACC0388,Renewable Project 0085,Qualification,1723300,80,2026-08-21,Aarav Shah,Partner,2026-09-22
+OPP00086,ACC0376,Renewable Project 0086,Negotiation,23786599,100,2026-06-24,Kabir Singh,Website,2025-01-17
+OPP00087,ACC0254,Renewable Project 0087,Prospecting,15579349,20,2026-03-22,Kabir Singh,Partner,2025-09-04
+OPP00088,ACC0024,Renewable Project 0088,Closed Lost,17324800,0,2026-07-09,Aarav Shah,Cold Call,2025-07-31
+OPP00089,ACC0162,Renewable Project 0089,Closed Won,1142015,100,2026-06-09,Aarav Shah,LinkedIn,2025-03-10
+OPP00090,ACC0158,Renewable Project 0090,Proposal,10606675,0,2026-06-16,Aarav Shah,Partner,2025-04-14
+OPP00091,ACC0082,Renewable Project 0091,Prospecting,14389482,0,2026-10-18,Kabir Singh,Referral,2026-09-01
+OPP00092,ACC0403,Renewable Project 0092,Closed Won,8270497,100,2026-11-02,Diya Patel,Referral,2025-02-04
+OPP00093,ACC0159,Renewable Project 0093,Closed Won,18678564,100,2026-02-13,Aarav Shah,Partner,2026-04-03
+OPP00094,ACC0188,Renewable Project 0094,Closed Won,3121259,100,2026-01-27,Ananya Rao,LinkedIn,2026-09-05
+OPP00095,ACC0060,Renewable Project 0095,Qualification,17881957,60,2026-03-21,Kabir Singh,Partner,2026-11-20
+OPP00096,ACC0403,Renewable Project 0096,Proposal,3602214,60,2026-03-22,Rohan Mehta,LinkedIn,2025-02-19
+OPP00097,ACC0305,Renewable Project 0097,Prospecting,19050831,0,2026-11-13,Rohan Mehta,LinkedIn,2025-09-08
+OPP00098,ACC0319,Renewable Project 0098,Qualification,20037303,10,2026-01-26,Ananya Rao,Cold Call,2025-02-15
+OPP00099,ACC0366,Renewable Project 0099,Closed Won,4894081,100,2026-12-12,Diya Patel,Referral,2026-02-16
+OPP00100,ACC0211,Renewable Project 0100,Closed Won,22408515,100,2026-02-11,Aarav Shah,Referral,2026-03-26
+OPP00101,ACC0406,Renewable Project 0101,Negotiation,13128832,10,2026-05-20,Kabir Singh,LinkedIn,2025-08-28
+OPP00102,ACC0152,Renewable Project 0102,Closed Won,20045655,100,2026-08-15,Aarav Shah,Referral,2026-07-07
+OPP00103,ACC0109,Renewable Project 0103,Negotiation,17162586,20,2026-12-05,Kabir Singh,Website,2025-08-11
+OPP00104,ACC0076,Renewable Project 0104,Proposal,17883852,0,2026-08-06,Rohan Mehta,LinkedIn,2025-02-27
+OPP00105,ACC0030,Renewable Project 0105,Proposal,12671124,60,2026-09-06,Aarav Shah,Referral,2025-05-24
+OPP00106,ACC0314,Renewable Project 0106,Closed Lost,21669897,0,2026-11-07,Ananya Rao,Website,2026-05-31
+OPP00107,ACC0486,Renewable Project 0107,Prospecting,23222084,0,2026-08-15,Diya Patel,Cold Call,2025-10-24
+OPP00108,ACC0117,Renewable Project 0108,Closed Lost,13324742,0,2026-08-01,Ananya Rao,Referral,2025-08-28
+OPP00109,ACC0415,Renewable Project 0109,Closed Won,9554612,100,2026-05-20,Diya Patel,Website,2026-08-13
+OPP00110,ACC0356,Renewable Project 0110,Prospecting,6785223,20,2026-04-21,Aarav Shah,Partner,2025-11-23
+OPP00111,ACC0192,Renewable Project 0111,Negotiation,17454460,40,2026-09-20,Aarav Shah,Partner,2026-08-15
+OPP00112,ACC0019,Renewable Project 0112,Closed Won,16392172,100,2026-02-28,Diya Patel,Website,2026-09-05
+OPP00113,ACC0432,Renewable Project 0113,Negotiation,20583128,40,2026-06-26,Rohan Mehta,LinkedIn,2026-11-20
+OPP00114,ACC0173,Renewable Project 0114,Closed Lost,22038218,0,2026-08-09,Kabir Singh,LinkedIn,2025-11-25
+OPP00115,ACC0228,Renewable Project 0115,Closed Lost,4963199,0,2026-02-26,Ananya Rao,Referral,2025-08-31
+OPP00116,ACC0350,Renewable Project 0116,Proposal,9914001,80,2026-05-26,Ananya Rao,Partner,2025-11-06
+OPP00117,ACC0183,Renewable Project 0117,Proposal,19541584,40,2026-12-14,Ananya Rao,LinkedIn,2025-05-27
+OPP00118,ACC0113,Renewable Project 0118,Closed Lost,19116535,0,2026-12-14,Aarav Shah,LinkedIn,2026-11-08
+OPP00119,ACC0183,Renewable Project 0119,Negotiation,5375819,40,2026-10-31,Ananya Rao,Partner,2026-06-18
+OPP00120,ACC0481,Renewable Project 0120,Prospecting,10848429,60,2026-09-07,Kabir Singh,Cold Call,2025-08-15
+OPP00121,ACC0146,Renewable Project 0121,Prospecting,17819546,40,2026-09-27,Kabir Singh,LinkedIn,2026-02-28
+OPP00122,ACC0319,Renewable Project 0122,Negotiation,4724843,100,2026-12-08,Diya Patel,Website,2025-11-04
+OPP00123,ACC0116,Renewable Project 0123,Closed Lost,18770171,0,2026-06-07,Aarav Shah,Referral,2025-10-09
+OPP00124,ACC0113,Renewable Project 0124,Closed Won,7562203,100,2026-01-24,Kabir Singh,LinkedIn,2025-03-04
+OPP00125,ACC0251,Renewable Project 0125,Negotiation,3036905,10,2026-04-23,Rohan Mehta,LinkedIn,2026-07-25
+OPP00126,ACC0476,Renewable Project 0126,Prospecting,2095964,60,2026-07-22,Aarav Shah,Cold Call,2026-08-29
+OPP00127,ACC0251,Renewable Project 0127,Qualification,23761930,0,2026-11-03,Aarav Shah,Website,2025-06-29
+OPP00128,ACC0303,Renewable Project 0128,Closed Won,3753548,100,2026-01-29,Kabir Singh,Referral,2026-10-04
+OPP00129,ACC0459,Renewable Project 0129,Qualification,17673228,60,2026-01-04,Rohan Mehta,LinkedIn,2026-11-27
+OPP00130,ACC0313,Renewable Project 0130,Qualification,7435115,0,2026-04-15,Diya Patel,Referral,2026-03-14
+OPP00131,ACC0118,Renewable Project 0131,Prospecting,19612397,40,2026-06-04,Kabir Singh,Partner,2026-07-24
+OPP00132,ACC0301,Renewable Project 0132,Negotiation,8231512,0,2026-04-19,Rohan Mehta,LinkedIn,2026-05-23
+OPP00133,ACC0161,Renewable Project 0133,Closed Lost,2519798,0,2026-03-12,Aarav Shah,LinkedIn,2025-02-18
+OPP00134,ACC0401,Renewable Project 0134,Qualification,4431726,10,2026-05-11,Rohan Mehta,Partner,2025-12-19
+OPP00135,ACC0198,Renewable Project 0135,Proposal,3689289,40,2026-05-29,Aarav Shah,Cold Call,2026-10-21
+OPP00136,ACC0260,Renewable Project 0136,Negotiation,6891620,100,2026-06-17,Kabir Singh,LinkedIn,2026-11-19
+OPP00137,ACC0148,Renewable Project 0137,Closed Lost,24713031,0,2026-03-03,Kabir Singh,Referral,2026-01-26
+OPP00138,ACC0240,Renewable Project 0138,Prospecting,16436862,0,2026-01-04,Ananya Rao,Website,2026-06-22
+OPP00139,ACC0047,Renewable Project 0139,Proposal,16073521,100,2026-09-12,Ananya Rao,Referral,2025-11-23
+OPP00140,ACC0475,Renewable Project 0140,Proposal,15172998,40,2026-08-09,Ananya Rao,Cold Call,2026-03-03
+OPP00141,ACC0399,Renewable Project 0141,Closed Won,16624616,100,2026-03-31,Kabir Singh,Website,2026-02-23
+OPP00142,ACC0198,Renewable Project 0142,Proposal,19625691,10,2026-03-08,Diya Patel,Referral,2025-06-02
+OPP00143,ACC0047,Renewable Project 0143,Prospecting,889872,0,2026-07-14,Kabir Singh,Referral,2025-11-04
+OPP00144,ACC0078,Renewable Project 0144,Negotiation,20883014,100,2026-09-30,Rohan Mehta,Partner,2026-01-21
+OPP00145,ACC0124,Renewable Project 0145,Closed Won,21968628,100,2026-12-27,Kabir Singh,Cold Call,2025-07-08
+OPP00146,ACC0075,Renewable Project 0146,Prospecting,19986686,20,2026-04-28,Kabir Singh,Partner,2026-07-05
+OPP00147,ACC0359,Renewable Project 0147,Closed Won,17963536,100,2026-09-14,Aarav Shah,Website,2026-04-30
+OPP00148,ACC0137,Renewable Project 0148,Qualification,12525520,60,2026-10-14,Aarav Shah,Partner,2025-09-04
+OPP00149,ACC0090,Renewable Project 0149,Negotiation,22037384,40,2026-12-09,Aarav Shah,Cold Call,2025-08-19
+OPP00150,ACC0400,Renewable Project 0150,Proposal,5672569,20,2026-07-01,Kabir Singh,LinkedIn,2025-11-04
+OPP00151,ACC0325,Renewable Project 0151,Closed Won,14164516,100,2026-02-06,Diya Patel,LinkedIn,2025-05-28
+OPP00152,ACC0500,Renewable Project 0152,Proposal,13100510,0,2026-07-23,Rohan Mehta,Website,2026-04-20
+OPP00153,ACC0061,Renewable Project 0153,Closed Won,1897824,100,2026-01-22,Rohan Mehta,LinkedIn,2025-03-01
+OPP00154,ACC0138,Renewable Project 0154,Closed Won,3633973,100,2026-08-12,Diya Patel,Partner,2026-07-30
+OPP00155,ACC0050,Renewable Project 0155,Negotiation,22838002,0,2026-01-10,Diya Patel,Website,2026-02-27
+OPP00156,ACC0259,Renewable Project 0156,Closed Won,21153119,100,2026-08-24,Rohan Mehta,Cold Call,2026-03-03
+OPP00157,ACC0461,Renewable Project 0157,Closed Won,13928599,100,2026-02-09,Ananya Rao,Website,2026-07-25
+OPP00158,ACC0107,Renewable Project 0158,Prospecting,9071437,20,2026-06-10,Aarav Shah,Website,2026-06-27
+OPP00159,ACC0113,Renewable Project 0159,Proposal,4661054,60,2026-10-22,Aarav Shah,Referral,2025-05-18
+OPP00160,ACC0350,Renewable Project 0160,Closed Lost,21342112,0,2026-08-08,Rohan Mehta,Referral,2026-02-02
+OPP00161,ACC0254,Renewable Project 0161,Prospecting,484000,100,2026-10-21,Diya Patel,Website,2025-09-06
+OPP00162,ACC0118,Renewable Project 0162,Closed Won,11516037,100,2026-07-27,Ananya Rao,LinkedIn,2025-09-19
+OPP00163,ACC0493,Renewable Project 0163,Closed Lost,24970208,0,2026-12-30,Rohan Mehta,Referral,2025-07-28
+OPP00164,ACC0198,Renewable Project 0164,Prospecting,24171229,100,2026-11-24,Aarav Shah,Cold Call,2025-12-05
+OPP00165,ACC0337,Renewable Project 0165,Negotiation,21601173,80,2026-08-02,Kabir Singh,Partner,2026-10-25
+OPP00166,ACC0365,Renewable Project 0166,Proposal,13943090,100,2026-05-29,Diya Patel,Referral,2025-03-22
+OPP00167,ACC0051,Renewable Project 0167,Negotiation,10938877,10,2026-02-28,Kabir Singh,Website,2026-04-06
+OPP00168,ACC0245,Renewable Project 0168,Prospecting,13069981,0,2026-07-27,Rohan Mehta,LinkedIn,2026-01-15
+OPP00169,ACC0403,Renewable Project 0169,Prospecting,16219724,10,2026-01-11,Aarav Shah,Partner,2025-04-05
+OPP00170,ACC0426,Renewable Project 0170,Negotiation,14471109,100,2026-06-16,Ananya Rao,Referral,2026-07-03
+OPP00171,ACC0035,Renewable Project 0171,Closed Won,17735308,100,2026-03-29,Kabir Singh,LinkedIn,2025-07-15
+OPP00172,ACC0302,Renewable Project 0172,Closed Won,7974826,100,2026-11-13,Ananya Rao,LinkedIn,2025-02-22
+OPP00173,ACC0410,Renewable Project 0173,Negotiation,1347996,0,2026-08-24,Aarav Shah,LinkedIn,2025-10-02
+OPP00174,ACC0499,Renewable Project 0174,Prospecting,10213934,40,2026-12-20,Kabir Singh,Website,2026-01-22
+OPP00175,ACC0069,Renewable Project 0175,Negotiation,5067911,100,2026-07-05,Ananya Rao,Cold Call,2026-11-21
+OPP00176,ACC0349,Renewable Project 0176,Qualification,12565298,20,2026-02-15,Ananya Rao,LinkedIn,2026-09-12
+OPP00177,ACC0320,Renewable Project 0177,Closed Lost,5108939,0,2026-08-12,Kabir Singh,Partner,2026-09-10
+OPP00178,ACC0421,Renewable Project 0178,Closed Won,6504597,100,2026-02-24,Aarav Shah,Referral,2025-02-10
+OPP00179,ACC0468,Renewable Project 0179,Closed Won,17695845,100,2026-05-05,Ananya Rao,Partner,2025-03-16
+OPP00180,ACC0049,Renewable Project 0180,Closed Lost,18198464,0,2026-08-12,Rohan Mehta,Website,2025-07-12
+OPP00181,ACC0405,Renewable Project 0181,Prospecting,1633640,80,2026-10-29,Kabir Singh,Website,2026-08-25
+OPP00182,ACC0074,Renewable Project 0182,Closed Won,763953,100,2026-07-25,Diya Patel,Partner,2026-11-19
+OPP00183,ACC0192,Renewable Project 0183,Qualification,6301865,40,2026-09-26,Diya Patel,Cold Call,2026-07-27
+OPP00184,ACC0261,Renewable Project 0184,Closed Lost,6684323,0,2026-02-10,Aarav Shah,Website,2025-08-11
+OPP00185,ACC0356,Renewable Project 0185,Qualification,21590869,80,2026-07-22,Rohan Mehta,Website,2026-05-06
+OPP00186,ACC0070,Renewable Project 0186,Closed Won,24828618,100,2026-06-08,Ananya Rao,Partner,2025-08-02
+OPP00187,ACC0090,Renewable Project 0187,Closed Won,935503,100,2026-06-23,Diya Patel,Website,2025-12-07
+OPP00188,ACC0260,Renewable Project 0188,Prospecting,9061249,100,2026-04-24,Aarav Shah,Cold Call,2025-11-07
+OPP00189,ACC0126,Renewable Project 0189,Proposal,10561825,40,2026-06-20,Rohan Mehta,Cold Call,2025-01-16
+OPP00190,ACC0231,Renewable Project 0190,Closed Won,17364499,100,2026-03-28,Rohan Mehta,Cold Call,2025-08-05
+OPP00191,ACC0295,Renewable Project 0191,Proposal,16638621,60,2026-02-09,Aarav Shah,Referral,2025-07-14
+OPP00192,ACC0498,Renewable Project 0192,Qualification,5027421,100,2026-09-19,Aarav Shah,Cold Call,2025-05-01
+OPP00193,ACC0419,Renewable Project 0193,Qualification,22723606,40,2026-11-21,Ananya Rao,Cold Call,2026-05-06
+OPP00194,ACC0129,Renewable Project 0194,Prospecting,15731215,0,2026-02-28,Aarav Shah,Referral,2025-09-06
+OPP00195,ACC0280,Renewable Project 0195,Closed Won,20726459,100,2026-09-29,Ananya Rao,LinkedIn,2026-09-11
+OPP00196,ACC0313,Renewable Project 0196,Negotiation,19525150,80,2026-09-19,Ananya Rao,Website,2025-07-29
+OPP00197,ACC0100,Renewable Project 0197,Prospecting,14942370,10,2026-04-10,Kabir Singh,Cold Call,2026-02-11
+OPP00198,ACC0326,Renewable Project 0198,Proposal,828110,80,2026-06-28,Rohan Mehta,Website,2025-09-03
+OPP00199,ACC0297,Renewable Project 0199,Proposal,4468346,0,2026-06-29,Rohan Mehta,Partner,2026-07-20
+OPP00200,ACC0182,Renewable Project 0200,Qualification,21629822,100,2026-11-27,Rohan Mehta,Website,2025-11-26
+OPP00201,ACC0174,Renewable Project 0201,Proposal,23991419,60,2026-03-17,Kabir Singh,Referral,2025-10-17
+OPP00202,ACC0316,Renewable Project 0202,Qualification,13580322,40,2026-05-01,Ananya Rao,Website,2026-01-25
+OPP00203,ACC0364,Renewable Project 0203,Proposal,21370915,40,2026-02-22,Ananya Rao,Website,2026-04-23
+OPP00204,ACC0188,Renewable Project 0204,Closed Won,16520947,100,2026-03-16,Aarav Shah,Website,2026-07-01
+OPP00205,ACC0057,Renewable Project 0205,Qualification,7403314,100,2026-05-12,Kabir Singh,LinkedIn,2026-10-27
+OPP00206,ACC0031,Renewable Project 0206,Negotiation,20738095,80,2026-04-12,Aarav Shah,LinkedIn,2026-01-03
+OPP00207,ACC0084,Renewable Project 0207,Negotiation,11774217,0,2026-03-30,Kabir Singh,Partner,2025-11-12
+OPP00208,ACC0152,Renewable Project 0208,Negotiation,23953983,40,2026-11-05,Aarav Shah,Referral,2025-09-25
+OPP00209,ACC0473,Renewable Project 0209,Negotiation,9574391,10,2026-03-20,Diya Patel,Website,2026-01-04
+OPP00210,ACC0036,Renewable Project 0210,Negotiation,10798540,40,2026-12-02,Rohan Mehta,Website,2026-06-10
+OPP00211,ACC0213,Renewable Project 0211,Closed Won,3156492,100,2026-02-08,Rohan Mehta,Website,2026-05-25
+OPP00212,ACC0414,Renewable Project 0212,Negotiation,3784150,0,2026-04-01,Ananya Rao,Website,2026-04-23
+OPP00213,ACC0408,Renewable Project 0213,Negotiation,23169530,60,2026-11-18,Diya Patel,LinkedIn,2025-04-11
+OPP00214,ACC0364,Renewable Project 0214,Closed Won,5936321,100,2026-09-10,Rohan Mehta,Partner,2026-04-26
+OPP00215,ACC0106,Renewable Project 0215,Negotiation,18769104,10,2026-08-26,Ananya Rao,Cold Call,2025-11-24
+OPP00216,ACC0414,Renewable Project 0216,Qualification,14574511,40,2026-10-16,Diya Patel,Referral,2025-07-28
+OPP00217,ACC0342,Renewable Project 0217,Qualification,372019,40,2026-10-24,Rohan Mehta,Website,2026-01-15
+OPP00218,ACC0220,Renewable Project 0218,Prospecting,2015317,20,2026-08-18,Aarav Shah,Partner,2025-11-17
+OPP00219,ACC0391,Renewable Project 0219,Closed Won,17206217,100,2026-12-15,Kabir Singh,Cold Call,2026-02-28
+OPP00220,ACC0163,Renewable Project 0220,Closed Won,8452637,100,2026-10-17,Diya Patel,Partner,2025-02-16
+OPP00221,ACC0439,Renewable Project 0221,Closed Lost,20273204,0,2026-11-26,Ananya Rao,LinkedIn,2026-07-31
+OPP00222,ACC0220,Renewable Project 0222,Negotiation,20154238,0,2026-11-22,Diya Patel,Cold Call,2025-08-15
+OPP00223,ACC0270,Renewable Project 0223,Proposal,9232339,60,2026-11-16,Ananya Rao,Partner,2025-05-30
+OPP00224,ACC0120,Renewable Project 0224,Prospecting,7295927,80,2026-06-15,Diya Patel,LinkedIn,2025-01-17
+OPP00225,ACC0394,Renewable Project 0225,Negotiation,2666826,10,2026-11-18,Ananya Rao,Partner,2025-09-25
+OPP00226,ACC0336,Renewable Project 0226,Negotiation,24807263,40,2026-06-11,Rohan Mehta,Partner,2026-07-21
+OPP00227,ACC0400,Renewable Project 0227,Closed Lost,4540447,0,2026-03-19,Aarav Shah,Cold Call,2026-08-22
+OPP00228,ACC0182,Renewable Project 0228,Qualification,12502349,10,2026-08-14,Rohan Mehta,LinkedIn,2026-08-17
+OPP00229,ACC0479,Renewable Project 0229,Proposal,394771,40,2026-02-04,Aarav Shah,Website,2026-03-04
+OPP00230,ACC0106,Renewable Project 0230,Negotiation,22241852,80,2026-08-29,Rohan Mehta,Referral,2025-10-30
+OPP00231,ACC0217,Renewable Project 0231,Negotiation,5999593,40,2026-08-15,Rohan Mehta,Cold Call,2025-06-06
+OPP00232,ACC0205,Renewable Project 0232,Negotiation,18036139,60,2026-11-20,Diya Patel,LinkedIn,2025-07-20
+OPP00233,ACC0070,Renewable Project 0233,Closed Won,11636719,100,2026-06-05,Kabir Singh,Partner,2025-12-04
+OPP00234,ACC0044,Renewable Project 0234,Qualification,18848124,100,2026-05-21,Ananya Rao,LinkedIn,2025-08-24
+OPP00235,ACC0329,Renewable Project 0235,Closed Won,10356142,100,2026-10-30,Ananya Rao,Referral,2026-01-24
+OPP00236,ACC0301,Renewable Project 0236,Negotiation,8749970,60,2026-01-29,Ananya Rao,Referral,2026-08-07
+OPP00237,ACC0228,Renewable Project 0237,Closed Won,20943749,100,2026-06-30,Aarav Shah,Website,2025-09-09
+OPP00238,ACC0184,Renewable Project 0238,Closed Won,22561047,100,2026-09-17,Ananya Rao,Website,2026-05-27
+OPP00239,ACC0107,Renewable Project 0239,Qualification,10675111,80,2026-02-07,Ananya Rao,Referral,2026-07-18
+OPP00240,ACC0084,Renewable Project 0240,Qualification,21397818,80,2026-06-08,Diya Patel,Cold Call,2026-11-02
+OPP00241,ACC0338,Renewable Project 0241,Closed Lost,19708206,0,2026-08-25,Rohan Mehta,Cold Call,2025-12-12
+OPP00242,ACC0250,Renewable Project 0242,Proposal,21694808,0,2026-08-20,Ananya Rao,Partner,2025-09-21
+OPP00243,ACC0363,Renewable Project 0243,Closed Lost,2612854,0,2026-01-20,Kabir Singh,Website,2026-05-16
+OPP00244,ACC0441,Renewable Project 0244,Qualification,7534268,60,2026-01-30,Ananya Rao,Partner,2026-10-20
+OPP00245,ACC0021,Renewable Project 0245,Negotiation,2659409,60,2026-07-08,Aarav Shah,Website,2026-05-18
+OPP00246,ACC0196,Renewable Project 0246,Closed Won,14720919,100,2026-05-27,Aarav Shah,Referral,2026-04-17
+OPP00247,ACC0178,Renewable Project 0247,Closed Lost,14592726,0,2026-02-09,Aarav Shah,Cold Call,2025-06-22
+OPP00248,ACC0417,Renewable Project 0248,Qualification,20078215,20,2026-11-27,Ananya Rao,Cold Call,2025-12-27
+OPP00249,ACC0475,Renewable Project 0249,Closed Won,16036859,100,2026-02-16,Diya Patel,Referral,2025-06-23
+OPP00250,ACC0007,Renewable Project 0250,Proposal,10377730,100,2026-11-11,Kabir Singh,Partner,2025-05-24
+OPP00251,ACC0070,Renewable Project 0251,Prospecting,20078838,20,2026-11-01,Ananya Rao,Partner,2026-07-14
+OPP00252,ACC0127,Renewable Project 0252,Negotiation,11424889,0,2026-09-17,Diya Patel,LinkedIn,2026-05-16
+OPP00253,ACC0399,Renewable Project 0253,Negotiation,17802508,0,2026-07-16,Diya Patel,Website,2025-07-08
+OPP00254,ACC0466,Renewable Project 0254,Closed Lost,20954568,0,2026-08-25,Ananya Rao,Partner,2026-07-10
+OPP00255,ACC0160,Renewable Project 0255,Proposal,19360863,40,2026-10-25,Ananya Rao,Referral,2026-10-20
+OPP00256,ACC0248,Renewable Project 0256,Qualification,20750450,0,2026-10-11,Diya Patel,Partner,2025-03-02
+OPP00257,ACC0203,Renewable Project 0257,Prospecting,23600045,20,2026-01-22,Diya Patel,Cold Call,2026-06-21
+OPP00258,ACC0148,Renewable Project 0258,Proposal,10548825,60,2026-08-19,Diya Patel,Website,2025-02-04
+OPP00259,ACC0472,Renewable Project 0259,Qualification,10239349,0,2026-10-20,Ananya Rao,LinkedIn,2025-03-18
+OPP00260,ACC0143,Renewable Project 0260,Closed Won,439073,100,2026-11-30,Diya Patel,Website,2026-11-16
+OPP00261,ACC0432,Renewable Project 0261,Proposal,17386497,40,2026-04-07,Aarav Shah,Cold Call,2025-02-19
+OPP00262,ACC0199,Renewable Project 0262,Closed Lost,24143188,0,2026-06-14,Ananya Rao,Cold Call,2025-01-07
+OPP00263,ACC0405,Renewable Project 0263,Closed Lost,21441227,0,2026-11-06,Aarav Shah,Cold Call,2026-02-27
+OPP00264,ACC0426,Renewable Project 0264,Negotiation,18112826,80,2026-09-01,Rohan Mehta,Cold Call,2025-05-21
+OPP00265,ACC0154,Renewable Project 0265,Closed Lost,13004301,0,2026-09-14,Ananya Rao,Referral,2026-10-08
+OPP00266,ACC0492,Renewable Project 0266,Closed Won,8002342,100,2026-03-19,Rohan Mehta,LinkedIn,2025-08-25
+OPP00267,ACC0376,Renewable Project 0267,Negotiation,20886100,80,2026-02-01,Diya Patel,Cold Call,2025-03-11
+OPP00268,ACC0384,Renewable Project 0268,Qualification,1309165,100,2026-08-19,Diya Patel,Cold Call,2025-06-04
+OPP00269,ACC0142,Renewable Project 0269,Proposal,5550101,60,2026-02-22,Kabir Singh,Partner,2025-01-10
+OPP00270,ACC0313,Renewable Project 0270,Negotiation,24623175,10,2026-06-25,Diya Patel,LinkedIn,2025-08-12
+OPP00271,ACC0165,Renewable Project 0271,Closed Won,4183817,100,2026-02-13,Rohan Mehta,Website,2026-06-02
+OPP00272,ACC0314,Renewable Project 0272,Proposal,12144780,10,2026-09-16,Diya Patel,LinkedIn,2026-04-12
+OPP00273,ACC0021,Renewable Project 0273,Closed Won,7182973,100,2026-11-27,Ananya Rao,LinkedIn,2026-01-18
+OPP00274,ACC0082,Renewable Project 0274,Negotiation,17603731,100,2026-03-30,Diya Patel,LinkedIn,2025-03-03
+OPP00275,ACC0069,Renewable Project 0275,Prospecting,11001068,0,2026-01-21,Kabir Singh,Cold Call,2026-09-25
+OPP00276,ACC0131,Renewable Project 0276,Closed Lost,4537382,0,2026-05-07,Diya Patel,Cold Call,2026-10-16
+OPP00277,ACC0087,Renewable Project 0277,Proposal,2300053,100,2026-12-29,Rohan Mehta,Referral,2026-11-14
+OPP00278,ACC0218,Renewable Project 0278,Proposal,5271983,10,2026-08-13,Rohan Mehta,Website,2026-09-24
+OPP00279,ACC0421,Renewable Project 0279,Negotiation,17786617,80,2026-08-13,Diya Patel,Partner,2026-05-10
+OPP00280,ACC0472,Renewable Project 0280,Prospecting,2235681,20,2026-09-26,Rohan Mehta,LinkedIn,2026-11-07
+OPP00281,ACC0305,Renewable Project 0281,Negotiation,2811913,20,2026-09-25,Rohan Mehta,Website,2026-05-15
+OPP00282,ACC0403,Renewable Project 0282,Proposal,4317784,100,2026-11-09,Kabir Singh,Website,2025-01-17
+OPP00283,ACC0371,Renewable Project 0283,Proposal,16488308,0,2026-03-23,Ananya Rao,Referral,2025-01-07
+OPP00284,ACC0345,Renewable Project 0284,Closed Lost,13759833,0,2026-07-06,Kabir Singh,Partner,2026-06-29
+OPP00285,ACC0341,Renewable Project 0285,Proposal,11973987,0,2026-07-10,Aarav Shah,LinkedIn,2026-07-19
+OPP00286,ACC0384,Renewable Project 0286,Qualification,18576533,0,2026-05-25,Kabir Singh,Partner,2026-02-26
+OPP00287,ACC0396,Renewable Project 0287,Proposal,21289727,80,2026-07-18,Diya Patel,Referral,2025-01-13
+OPP00288,ACC0445,Renewable Project 0288,Closed Lost,6875655,0,2026-07-29,Ananya Rao,Cold Call,2025-01-18
+OPP00289,ACC0425,Renewable Project 0289,Qualification,1138698,100,2026-06-23,Diya Patel,Website,2026-06-27
+OPP00290,ACC0161,Renewable Project 0290,Qualification,20513358,100,2026-12-14,Aarav Shah,LinkedIn,2025-10-09
+OPP00291,ACC0178,Renewable Project 0291,Prospecting,1809657,40,2026-11-03,Ananya Rao,Cold Call,2026-07-03
+OPP00292,ACC0117,Renewable Project 0292,Prospecting,8446906,100,2026-01-27,Rohan Mehta,Referral,2025-10-21
+OPP00293,ACC0196,Renewable Project 0293,Closed Won,7947808,100,2026-11-20,Kabir Singh,Partner,2025-01-18
+OPP00294,ACC0383,Renewable Project 0294,Closed Won,6188271,100,2026-11-28,Diya Patel,Website,2026-05-30
+OPP00295,ACC0490,Renewable Project 0295,Proposal,20907539,80,2026-06-21,Aarav Shah,LinkedIn,2026-11-22
+OPP00296,ACC0327,Renewable Project 0296,Negotiation,17572942,100,2026-02-03,Rohan Mehta,Cold Call,2026-03-17
+OPP00297,ACC0086,Renewable Project 0297,Proposal,19707475,10,2026-06-18,Kabir Singh,Cold Call,2025-07-03
+OPP00298,ACC0289,Renewable Project 0298,Closed Lost,8016824,0,2026-02-18,Rohan Mehta,Website,2025-04-20
+OPP00299,ACC0081,Renewable Project 0299,Closed Lost,9080852,0,2026-10-13,Kabir Singh,Partner,2025-04-09
+OPP00300,ACC0152,Renewable Project 0300,Proposal,24427055,60,2026-12-14,Ananya Rao,Referral,2026-06-21
+OPP00301,ACC0061,Renewable Project 0301,Closed Won,740999,100,2026-07-17,Rohan Mehta,Partner,2025-06-02
+OPP00302,ACC0061,Renewable Project 0302,Closed Won,3439189,100,2026-05-26,Rohan Mehta,Partner,2025-09-04
+OPP00303,ACC0354,Renewable Project 0303,Qualification,13450674,80,2026-05-10,Rohan Mehta,Partner,2025-07-16
+OPP00304,ACC0028,Renewable Project 0304,Qualification,6450853,100,2026-12-03,Ananya Rao,Website,2026-09-27
+OPP00305,ACC0442,Renewable Project 0305,Proposal,7872611,40,2026-11-05,Aarav Shah,Website,2026-06-24
+OPP00306,ACC0043,Renewable Project 0306,Closed Won,9046015,100,2026-03-18,Kabir Singh,Referral,2025-09-16
+OPP00307,ACC0169,Renewable Project 0307,Closed Lost,9509766,0,2026-06-20,Rohan Mehta,Partner,2025-12-29
+OPP00308,ACC0423,Renewable Project 0308,Closed Won,1553306,100,2026-02-11,Ananya Rao,Website,2025-10-01
+OPP00309,ACC0086,Renewable Project 0309,Closed Won,5739612,100,2026-10-26,Aarav Shah,Referral,2026-02-11
+OPP00310,ACC0177,Renewable Project 0310,Negotiation,10266258,40,2026-12-06,Kabir Singh,Referral,2025-03-22
+OPP00311,ACC0017,Renewable Project 0311,Closed Won,23594520,100,2026-03-14,Ananya Rao,Partner,2026-01-18
+OPP00312,ACC0098,Renewable Project 0312,Closed Won,8695243,100,2026-06-29,Kabir Singh,LinkedIn,2026-02-20
+OPP00313,ACC0454,Renewable Project 0313,Proposal,15849691,0,2026-06-08,Rohan Mehta,Partner,2026-04-16
+OPP00314,ACC0494,Renewable Project 0314,Negotiation,14234342,20,2026-12-02,Aarav Shah,LinkedIn,2026-08-02
+OPP00315,ACC0198,Renewable Project 0315,Closed Won,2593136,100,2026-12-24,Ananya Rao,Referral,2025-09-07
+OPP00316,ACC0098,Renewable Project 0316,Prospecting,5818017,80,2026-12-06,Aarav Shah,Website,2025-08-20
+OPP00317,ACC0065,Renewable Project 0317,Closed Won,13994240,100,2026-07-20,Rohan Mehta,Cold Call,2025-11-04
+OPP00318,ACC0330,Renewable Project 0318,Qualification,4672888,20,2026-03-08,Aarav Shah,Referral,2026-12-02
+OPP00319,ACC0341,Renewable Project 0319,Proposal,12202968,100,2026-11-01,Aarav Shah,Website,2025-03-24
+OPP00320,ACC0005,Renewable Project 0320,Closed Won,6674342,100,2026-12-29,Diya Patel,Referral,2026-11-01
+OPP00321,ACC0002,Renewable Project 0321,Qualification,13960025,10,2026-02-13,Aarav Shah,Partner,2026-10-28
+OPP00322,ACC0022,Renewable Project 0322,Qualification,24155362,0,2026-06-08,Kabir Singh,LinkedIn,2025-02-02
+OPP00323,ACC0112,Renewable Project 0323,Proposal,18747660,10,2026-10-14,Ananya Rao,Referral,2025-04-06
+OPP00324,ACC0057,Renewable Project 0324,Closed Won,17112382,100,2026-07-12,Diya Patel,Website,2026-02-20
+OPP00325,ACC0066,Renewable Project 0325,Prospecting,11111614,80,2026-11-26,Ananya Rao,Partner,2026-01-24
+OPP00326,ACC0330,Renewable Project 0326,Closed Lost,20470787,0,2026-06-18,Ananya Rao,Cold Call,2026-01-22
+OPP00327,ACC0098,Renewable Project 0327,Prospecting,12617574,40,2026-03-07,Rohan Mehta,Partner,2026-07-20
+OPP00328,ACC0144,Renewable Project 0328,Closed Lost,13697197,0,2026-12-10,Rohan Mehta,LinkedIn,2026-05-03
+OPP00329,ACC0368,Renewable Project 0329,Closed Lost,12503464,0,2026-12-26,Diya Patel,Partner,2025-02-27
+OPP00330,ACC0435,Renewable Project 0330,Proposal,17325099,10,2026-12-17,Rohan Mehta,Cold Call,2026-10-15
+OPP00331,ACC0125,Renewable Project 0331,Proposal,23877745,80,2026-09-27,Rohan Mehta,Website,2025-01-10
+OPP00332,ACC0167,Renewable Project 0332,Proposal,12791175,20,2026-02-17,Rohan Mehta,Referral,2025-06-25
+OPP00333,ACC0086,Renewable Project 0333,Negotiation,17783295,10,2026-11-27,Ananya Rao,LinkedIn,2025-03-26
+OPP00334,ACC0076,Renewable Project 0334,Prospecting,20660862,20,2026-12-10,Diya Patel,Cold Call,2026-05-27
+OPP00335,ACC0344,Renewable Project 0335,Prospecting,1693401,10,2026-08-05,Ananya Rao,LinkedIn,2026-03-21
+OPP00336,ACC0495,Renewable Project 0336,Prospecting,23797369,40,2026-09-18,Kabir Singh,Partner,2026-10-23
+OPP00337,ACC0424,Renewable Project 0337,Proposal,12729981,60,2026-07-05,Ananya Rao,LinkedIn,2025-12-06
+OPP00338,ACC0294,Renewable Project 0338,Qualification,10896841,100,2026-01-10,Kabir Singh,Cold Call,2026-08-03
+OPP00339,ACC0444,Renewable Project 0339,Negotiation,20038381,100,2026-07-05,Aarav Shah,Referral,2025-04-08
+OPP00340,ACC0059,Renewable Project 0340,Closed Lost,1436430,0,2026-06-08,Aarav Shah,Referral,2026-06-25
+OPP00341,ACC0138,Renewable Project 0341,Proposal,4405304,20,2026-04-03,Kabir Singh,LinkedIn,2025-02-13
+OPP00342,ACC0099,Renewable Project 0342,Negotiation,23942312,0,2026-04-20,Kabir Singh,Website,2025-08-24
+OPP00343,ACC0192,Renewable Project 0343,Proposal,23737821,80,2026-06-24,Ananya Rao,LinkedIn,2025-08-05
+OPP00344,ACC0243,Renewable Project 0344,Closed Won,14745074,100,2026-09-06,Kabir Singh,Partner,2026-08-04
+OPP00345,ACC0319,Renewable Project 0345,Closed Lost,4059395,0,2026-04-09,Diya Patel,Referral,2026-05-02
+OPP00346,ACC0049,Renewable Project 0346,Closed Won,2909786,100,2026-04-26,Aarav Shah,Referral,2025-10-05
+OPP00347,ACC0448,Renewable Project 0347,Closed Lost,1410714,0,2026-03-12,Aarav Shah,Referral,2025-02-17
+OPP00348,ACC0032,Renewable Project 0348,Prospecting,8951524,20,2026-03-21,Kabir Singh,Website,2025-03-18
+OPP00349,ACC0391,Renewable Project 0349,Closed Won,12873061,100,2026-02-09,Rohan Mehta,Website,2026-12-02
+OPP00350,ACC0277,Renewable Project 0350,Closed Won,11618950,100,2026-06-01,Rohan Mehta,Cold Call,2025-10-15
+OPP00351,ACC0020,Renewable Project 0351,Qualification,21349967,0,2026-02-21,Kabir Singh,LinkedIn,2026-07-11
+OPP00352,ACC0154,Renewable Project 0352,Closed Lost,5498575,0,2026-09-17,Diya Patel,LinkedIn,2026-08-01
+OPP00353,ACC0383,Renewable Project 0353,Prospecting,18639249,10,2026-10-04,Rohan Mehta,Partner,2026-11-05
+OPP00354,ACC0068,Renewable Project 0354,Negotiation,19958747,60,2026-09-27,Kabir Singh,Referral,2025-02-03
+OPP00355,ACC0366,Renewable Project 0355,Qualification,20351240,60,2026-01-20,Diya Patel,Website,2025-07-03
+OPP00356,ACC0372,Renewable Project 0356,Proposal,24150969,80,2026-12-05,Diya Patel,Partner,2025-11-19
+OPP00357,ACC0214,Renewable Project 0357,Closed Won,21902433,100,2026-06-22,Ananya Rao,Partner,2025-01-17
+OPP00358,ACC0143,Renewable Project 0358,Negotiation,16345285,40,2026-11-13,Diya Patel,Website,2025-08-01
+OPP00359,ACC0376,Renewable Project 0359,Proposal,12106890,40,2026-03-09,Rohan Mehta,LinkedIn,2026-08-25
+OPP00360,ACC0232,Renewable Project 0360,Qualification,1664474,40,2026-11-02,Rohan Mehta,Referral,2025-05-28
+OPP00361,ACC0213,Renewable Project 0361,Closed Won,15872384,100,2026-07-12,Kabir Singh,LinkedIn,2026-02-12
+OPP00362,ACC0079,Renewable Project 0362,Prospecting,8300418,60,2026-03-20,Kabir Singh,Partner,2025-03-20
+OPP00363,ACC0214,Renewable Project 0363,Proposal,10000033,20,2026-03-25,Diya Patel,Referral,2025-11-03
+OPP00364,ACC0116,Renewable Project 0364,Closed Lost,22647940,0,2026-04-03,Aarav Shah,Cold Call,2025-06-16
+OPP00365,ACC0092,Renewable Project 0365,Closed Won,19984714,100,2026-12-21,Ananya Rao,Partner,2026-08-01
+OPP00366,ACC0270,Renewable Project 0366,Proposal,22271977,60,2026-11-16,Aarav Shah,LinkedIn,2025-09-04
+OPP00367,ACC0411,Renewable Project 0367,Closed Won,6449951,100,2026-03-26,Diya Patel,LinkedIn,2026-08-04
+OPP00368,ACC0381,Renewable Project 0368,Closed Won,15239573,100,2026-08-13,Diya Patel,LinkedIn,2026-02-03
+OPP00369,ACC0489,Renewable Project 0369,Closed Won,1819720,100,2026-01-23,Aarav Shah,Website,2026-11-25
+OPP00370,ACC0168,Renewable Project 0370,Negotiation,5431930,20,2026-07-30,Ananya Rao,Partner,2026-07-08
+OPP00371,ACC0058,Renewable Project 0371,Qualification,7746110,0,2026-07-06,Aarav Shah,Referral,2025-12-06
+OPP00372,ACC0284,Renewable Project 0372,Qualification,24670590,20,2026-12-13,Kabir Singh,LinkedIn,2026-01-29
+OPP00373,ACC0026,Renewable Project 0373,Qualification,5384639,20,2026-05-02,Rohan Mehta,LinkedIn,2025-05-24
+OPP00374,ACC0369,Renewable Project 0374,Negotiation,10574265,10,2026-08-16,Kabir Singh,Website,2025-03-22
+OPP00375,ACC0447,Renewable Project 0375,Prospecting,10621147,80,2026-11-09,Rohan Mehta,Referral,2026-05-28
+OPP00376,ACC0066,Renewable Project 0376,Negotiation,20598603,20,2026-05-26,Diya Patel,Partner,2025-12-21
+OPP00377,ACC0409,Renewable Project 0377,Proposal,16205843,100,2026-08-18,Ananya Rao,Cold Call,2025-02-24
+OPP00378,ACC0248,Renewable Project 0378,Qualification,21941366,80,2026-04-30,Aarav Shah,Website,2025-04-11
+OPP00379,ACC0254,Renewable Project 0379,Closed Won,22309649,100,2026-10-01,Ananya Rao,Partner,2026-03-24
+OPP00380,ACC0387,Renewable Project 0380,Proposal,7988170,80,2026-05-03,Aarav Shah,Cold Call,2025-08-26
+OPP00381,ACC0456,Renewable Project 0381,Prospecting,17936426,40,2026-06-08,Kabir Singh,LinkedIn,2025-03-19
+OPP00382,ACC0044,Renewable Project 0382,Closed Won,15590110,100,2026-08-29,Kabir Singh,LinkedIn,2025-12-15
+OPP00383,ACC0097,Renewable Project 0383,Prospecting,6490327,80,2026-04-10,Aarav Shah,Referral,2026-09-12
+OPP00384,ACC0042,Renewable Project 0384,Closed Won,23316486,100,2026-07-08,Ananya Rao,Cold Call,2026-09-21
+OPP00385,ACC0500,Renewable Project 0385,Closed Won,13107261,100,2026-12-14,Aarav Shah,LinkedIn,2026-09-02
+OPP00386,ACC0227,Renewable Project 0386,Proposal,16133239,0,2026-10-20,Diya Patel,LinkedIn,2026-02-11
+OPP00387,ACC0262,Renewable Project 0387,Closed Won,18487451,100,2026-08-14,Kabir Singh,Referral,2025-12-01
+OPP00388,ACC0167,Renewable Project 0388,Proposal,18485532,0,2026-08-25,Diya Patel,Partner,2025-01-31
+OPP00389,ACC0436,Renewable Project 0389,Proposal,18454413,100,2026-05-25,Kabir Singh,LinkedIn,2026-10-12
+OPP00390,ACC0279,Renewable Project 0390,Prospecting,4378784,40,2026-07-15,Kabir Singh,Website,2025-10-07
+OPP00391,ACC0089,Renewable Project 0391,Qualification,13272270,100,2026-09-15,Rohan Mehta,Website,2026-04-07
+OPP00392,ACC0379,Renewable Project 0392,Closed Lost,24166796,0,2026-09-28,Diya Patel,Partner,2026-05-18
+OPP00393,ACC0178,Renewable Project 0393,Proposal,21959264,20,2026-08-03,Diya Patel,Cold Call,2025-08-22
+OPP00394,ACC0427,Renewable Project 0394,Negotiation,7018419,20,2026-03-24,Rohan Mehta,Referral,2025-12-31
+OPP00395,ACC0403,Renewable Project 0395,Proposal,20888676,60,2026-04-13,Ananya Rao,Website,2026-07-21
+OPP00396,ACC0197,Renewable Project 0396,Negotiation,7352983,40,2026-11-06,Diya Patel,Website,2026-01-20
+OPP00397,ACC0307,Renewable Project 0397,Prospecting,3303380,0,2026-03-12,Aarav Shah,Partner,2026-03-19
+OPP00398,ACC0267,Renewable Project 0398,Proposal,17338601,20,2026-05-09,Rohan Mehta,Cold Call,2025-07-10
+OPP00399,ACC0268,Renewable Project 0399,Closed Won,7168863,100,2026-01-27,Diya Patel,Cold Call,2026-11-28
+OPP00400,ACC0074,Renewable Project 0400,Qualification,24943539,0,2026-11-25,Ananya Rao,Partner,2026-08-23
+OPP00401,ACC0008,Renewable Project 0401,Qualification,20634539,100,2026-09-04,Diya Patel,Website,2026-11-08
+OPP00402,ACC0408,Renewable Project 0402,Prospecting,16073477,100,2026-07-10,Kabir Singh,Referral,2026-01-25
+OPP00403,ACC0476,Renewable Project 0403,Proposal,6764524,20,2026-10-11,Aarav Shah,Website,2025-03-29
+OPP00404,ACC0297,Renewable Project 0404,Closed Won,6507838,100,2026-02-22,Rohan Mehta,Cold Call,2026-09-26
+OPP00405,ACC0164,Renewable Project 0405,Prospecting,15286491,60,2026-12-31,Kabir Singh,Website,2025-10-30
+OPP00406,ACC0485,Renewable Project 0406,Qualification,23442477,100,2026-09-22,Ananya Rao,Referral,2025-09-10
+OPP00407,ACC0085,Renewable Project 0407,Qualification,1059359,10,2026-03-05,Kabir Singh,LinkedIn,2025-03-17
+OPP00408,ACC0072,Renewable Project 0408,Closed Won,16885661,100,2026-05-26,Kabir Singh,Website,2025-03-26
+OPP00409,ACC0055,Renewable Project 0409,Negotiation,10851417,20,2026-02-12,Ananya Rao,Partner,2025-10-02
+OPP00410,ACC0393,Renewable Project 0410,Proposal,19228796,40,2026-03-24,Kabir Singh,LinkedIn,2025-06-07
+OPP00411,ACC0047,Renewable Project 0411,Closed Won,15052099,100,2026-05-20,Rohan Mehta,Partner,2026-01-25
+OPP00412,ACC0399,Renewable Project 0412,Negotiation,1744139,80,2026-08-19,Diya Patel,Partner,2026-10-12
+OPP00413,ACC0432,Renewable Project 0413,Closed Won,5723660,100,2026-09-20,Kabir Singh,Partner,2025-06-07
+OPP00414,ACC0238,Renewable Project 0414,Closed Won,20037044,100,2026-03-17,Rohan Mehta,Website,2026-02-03
+OPP00415,ACC0104,Renewable Project 0415,Qualification,4402092,10,2026-08-12,Diya Patel,Cold Call,2025-11-21
+OPP00416,ACC0210,Renewable Project 0416,Qualification,319518,40,2026-02-16,Diya Patel,LinkedIn,2026-01-05
+OPP00417,ACC0042,Renewable Project 0417,Prospecting,17203571,0,2026-04-24,Kabir Singh,Referral,2025-04-20
+OPP00418,ACC0316,Renewable Project 0418,Qualification,22228898,60,2026-08-19,Rohan Mehta,Cold Call,2025-04-04
+OPP00419,ACC0468,Renewable Project 0419,Closed Lost,23069276,0,2026-06-28,Kabir Singh,Website,2025-01-06
+OPP00420,ACC0454,Renewable Project 0420,Proposal,7480057,40,2026-01-14,Ananya Rao,Partner,2025-11-12
+OPP00421,ACC0268,Renewable Project 0421,Qualification,23714980,40,2026-08-01,Diya Patel,Referral,2026-04-01
+OPP00422,ACC0386,Renewable Project 0422,Closed Won,3449039,100,2026-01-28,Kabir Singh,LinkedIn,2026-01-04
+OPP00423,ACC0263,Renewable Project 0423,Negotiation,10336426,60,2026-07-22,Diya Patel,Cold Call,2025-10-04
+OPP00424,ACC0336,Renewable Project 0424,Prospecting,19803590,40,2026-09-15,Rohan Mehta,Cold Call,2025-04-15
+OPP00425,ACC0387,Renewable Project 0425,Proposal,23710851,100,2026-07-11,Aarav Shah,Referral,2025-05-16
+OPP00426,ACC0365,Renewable Project 0426,Proposal,2568620,10,2026-05-01,Kabir Singh,Website,2025-03-31
+OPP00427,ACC0259,Renewable Project 0427,Closed Won,3737379,100,2026-07-17,Kabir Singh,LinkedIn,2025-07-11
+OPP00428,ACC0283,Renewable Project 0428,Prospecting,11199445,10,2026-02-11,Diya Patel,Referral,2026-03-18
+OPP00429,ACC0114,Renewable Project 0429,Qualification,12313550,10,2026-07-11,Rohan Mehta,Partner,2026-04-05
+OPP00430,ACC0363,Renewable Project 0430,Proposal,7550259,0,2026-04-25,Ananya Rao,LinkedIn,2026-07-25
+OPP00431,ACC0040,Renewable Project 0431,Qualification,6545425,0,2026-01-15,Rohan Mehta,Cold Call,2026-07-23
+OPP00432,ACC0486,Renewable Project 0432,Negotiation,9722917,40,2026-06-13,Kabir Singh,Referral,2026-06-09
+OPP00433,ACC0417,Renewable Project 0433,Proposal,2679151,100,2026-02-20,Ananya Rao,Cold Call,2026-02-22
+OPP00434,ACC0220,Renewable Project 0434,Proposal,291743,0,2026-11-29,Rohan Mehta,Cold Call,2025-04-16
+OPP00435,ACC0129,Renewable Project 0435,Closed Lost,8809556,0,2026-06-21,Aarav Shah,Cold Call,2025-01-27
+OPP00436,ACC0008,Renewable Project 0436,Negotiation,14950387,0,2026-03-16,Diya Patel,Website,2025-04-02
+OPP00437,ACC0101,Renewable Project 0437,Prospecting,5771452,60,2026-03-12,Rohan Mehta,Cold Call,2025-12-29
+OPP00438,ACC0416,Renewable Project 0438,Negotiation,7100322,40,2026-01-20,Rohan Mehta,Partner,2026-07-22
+OPP00439,ACC0380,Renewable Project 0439,Closed Won,8200806,100,2026-05-27,Aarav Shah,Partner,2025-04-06
+OPP00440,ACC0176,Renewable Project 0440,Closed Won,18857530,100,2026-08-30,Kabir Singh,LinkedIn,2026-09-04
+OPP00441,ACC0107,Renewable Project 0441,Qualification,4027341,80,2026-12-23,Diya Patel,Cold Call,2026-09-05
+OPP00442,ACC0101,Renewable Project 0442,Closed Lost,8907116,0,2026-03-13,Rohan Mehta,Cold Call,2025-11-29
+OPP00443,ACC0260,Renewable Project 0443,Proposal,4835315,40,2026-12-28,Ananya Rao,Referral,2026-01-30
+OPP00444,ACC0478,Renewable Project 0444,Prospecting,14310053,60,2026-08-29,Rohan Mehta,Website,2025-01-13
+OPP00445,ACC0454,Renewable Project 0445,Qualification,6148931,100,2026-08-18,Diya Patel,LinkedIn,2025-10-26
+OPP00446,ACC0366,Renewable Project 0446,Prospecting,22003779,80,2026-11-12,Rohan Mehta,Cold Call,2026-02-28
+OPP00447,ACC0246,Renewable Project 0447,Closed Won,2020403,100,2026-01-03,Aarav Shah,Referral,2026-02-02
+OPP00448,ACC0275,Renewable Project 0448,Prospecting,21398488,10,2026-02-10,Rohan Mehta,Website,2025-03-28
+OPP00449,ACC0032,Renewable Project 0449,Prospecting,14987126,20,2026-01-10,Rohan Mehta,LinkedIn,2026-07-27
+OPP00450,ACC0137,Renewable Project 0450,Closed Won,7818370,100,2026-05-12,Ananya Rao,LinkedIn,2025-09-06
+OPP00451,ACC0012,Renewable Project 0451,Proposal,21956642,10,2026-04-21,Aarav Shah,Cold Call,2026-08-09
+OPP00452,ACC0395,Renewable Project 0452,Prospecting,756995,0,2026-03-18,Aarav Shah,LinkedIn,2026-06-18
+OPP00453,ACC0302,Renewable Project 0453,Prospecting,2435454,100,2026-10-08,Rohan Mehta,Referral,2025-06-23
+OPP00454,ACC0375,Renewable Project 0454,Prospecting,6512094,20,2026-11-08,Ananya Rao,LinkedIn,2026-01-25
+OPP00455,ACC0016,Renewable Project 0455,Qualification,24955464,0,2026-09-28,Rohan Mehta,Partner,2025-06-23
+OPP00456,ACC0129,Renewable Project 0456,Negotiation,2322723,20,2026-08-05,Rohan Mehta,Referral,2025-05-23
+OPP00457,ACC0063,Renewable Project 0457,Prospecting,5477528,10,2026-02-26,Diya Patel,Website,2025-10-03
+OPP00458,ACC0109,Renewable Project 0458,Prospecting,17592851,100,2026-05-28,Diya Patel,Website,2025-11-05
+OPP00459,ACC0375,Renewable Project 0459,Closed Won,17554625,100,2026-05-02,Ananya Rao,Cold Call,2025-10-02
+OPP00460,ACC0021,Renewable Project 0460,Negotiation,537635,0,2026-06-04,Kabir Singh,Cold Call,2026-05-20
+OPP00461,ACC0158,Renewable Project 0461,Proposal,833510,10,2026-03-04,Diya Patel,Partner,2025-05-30
+OPP00462,ACC0269,Renewable Project 0462,Negotiation,15608589,0,2026-01-25,Kabir Singh,Website,2025-03-06
+OPP00463,ACC0162,Renewable Project 0463,Qualification,17010394,100,2026-05-03,Aarav Shah,Website,2025-06-21
+OPP00464,ACC0260,Renewable Project 0464,Proposal,4972340,100,2026-08-03,Diya Patel,Website,2026-03-22
+OPP00465,ACC0412,Renewable Project 0465,Proposal,16994725,40,2026-11-24,Diya Patel,Website,2025-10-10
+OPP00466,ACC0102,Renewable Project 0466,Proposal,16095187,0,2026-11-15,Ananya Rao,LinkedIn,2026-03-08
+OPP00467,ACC0223,Renewable Project 0467,Closed Lost,21806188,0,2026-08-23,Kabir Singh,Referral,2025-11-03
+OPP00468,ACC0059,Renewable Project 0468,Prospecting,23363003,10,2026-02-02,Diya Patel,Referral,2026-05-11
+OPP00469,ACC0247,Renewable Project 0469,Closed Won,13584305,100,2026-02-26,Diya Patel,Partner,2025-03-20
+OPP00470,ACC0128,Renewable Project 0470,Prospecting,1943481,20,2026-09-13,Ananya Rao,LinkedIn,2026-01-05
+OPP00471,ACC0283,Renewable Project 0471,Closed Won,20088558,100,2026-11-02,Ananya Rao,Website,2025-09-15
+OPP00472,ACC0325,Renewable Project 0472,Negotiation,17627414,20,2026-10-02,Kabir Singh,Website,2025-09-10
+OPP00473,ACC0025,Renewable Project 0473,Closed Won,647891,100,2026-01-09,Aarav Shah,Cold Call,2026-10-03
+OPP00474,ACC0131,Renewable Project 0474,Prospecting,3331362,10,2026-11-20,Aarav Shah,Cold Call,2026-05-23
+OPP00475,ACC0353,Renewable Project 0475,Negotiation,21721721,60,2026-09-21,Rohan Mehta,Partner,2026-09-01
+OPP00476,ACC0196,Renewable Project 0476,Proposal,20675181,80,2026-10-22,Diya Patel,Website,2026-09-24
+OPP00477,ACC0281,Renewable Project 0477,Closed Won,1291566,100,2026-05-04,Kabir Singh,Partner,2025-07-20
+OPP00478,ACC0404,Renewable Project 0478,Proposal,13877775,100,2026-03-15,Diya Patel,LinkedIn,2026-04-14
+OPP00479,ACC0418,Renewable Project 0479,Negotiation,16843058,80,2026-05-30,Kabir Singh,Referral,2025-04-20
+OPP00480,ACC0154,Renewable Project 0480,Proposal,22108718,10,2026-08-08,Kabir Singh,Website,2025-05-19
+OPP00481,ACC0382,Renewable Project 0481,Qualification,1869282,40,2026-01-01,Kabir Singh,LinkedIn,2025-11-08
+OPP00482,ACC0133,Renewable Project 0482,Proposal,3684078,10,2026-11-11,Diya Patel,Website,2025-01-07
+OPP00483,ACC0227,Renewable Project 0483,Prospecting,10473903,40,2026-06-30,Ananya Rao,Cold Call,2026-02-10
+OPP00484,ACC0189,Renewable Project 0484,Closed Lost,9709521,0,2026-05-04,Diya Patel,Partner,2025-12-07
+OPP00485,ACC0476,Renewable Project 0485,Closed Won,20324682,100,2026-10-20,Kabir Singh,Cold Call,2026-09-28
+OPP00486,ACC0477,Renewable Project 0486,Closed Lost,21469187,0,2026-08-02,Rohan Mehta,Referral,2026-01-25
+OPP00487,ACC0265,Renewable Project 0487,Qualification,5100825,40,2026-04-06,Aarav Shah,Cold Call,2025-12-04
+OPP00488,ACC0372,Renewable Project 0488,Closed Won,24350993,100,2026-12-07,Kabir Singh,Website,2026-03-27
+OPP00489,ACC0486,Renewable Project 0489,Closed Won,7055697,100,2026-12-09,Rohan Mehta,Cold Call,2025-12-09
+OPP00490,ACC0434,Renewable Project 0490,Negotiation,9525707,20,2026-02-13,Ananya Rao,Website,2026-03-17
+OPP00491,ACC0134,Renewable Project 0491,Negotiation,5845095,60,2026-09-26,Kabir Singh,Referral,2026-10-29
+OPP00492,ACC0211,Renewable Project 0492,Qualification,7688096,10,2026-07-04,Rohan Mehta,Cold Call,2026-09-01
+OPP00493,ACC0060,Renewable Project 0493,Closed Won,3303407,100,2026-02-04,Kabir Singh,Partner,2025-05-20
+OPP00494,ACC0428,Renewable Project 0494,Proposal,18444447,20,2026-09-27,Diya Patel,Partner,2025-11-04
+OPP00495,ACC0377,Renewable Project 0495,Prospecting,657974,40,2026-10-06,Rohan Mehta,Partner,2025-11-25
+OPP00496,ACC0395,Renewable Project 0496,Qualification,20631940,10,2026-09-17,Diya Patel,Cold Call,2026-09-10
+OPP00497,ACC0450,Renewable Project 0497,Closed Lost,7068922,0,2026-09-17,Diya Patel,Cold Call,2025-07-25
+OPP00498,ACC0431,Renewable Project 0498,Closed Won,23874791,100,2026-10-11,Rohan Mehta,Cold Call,2026-05-06
+OPP00499,ACC0364,Renewable Project 0499,Closed Lost,12966160,0,2026-01-11,Aarav Shah,Website,2025-11-18
+OPP00500,ACC0364,Renewable Project 0500,Negotiation,18179098,0,2026-07-19,Rohan Mehta,Referral,2025-07-01
+OPP00501,ACC0457,Renewable Project 0501,Qualification,6706182,60,2026-08-29,Aarav Shah,Partner,2026-02-12
+OPP00502,ACC0213,Renewable Project 0502,Qualification,7249366,80,2026-01-23,Kabir Singh,Website,2025-11-23
+OPP00503,ACC0216,Renewable Project 0503,Qualification,2721321,0,2026-11-22,Kabir Singh,Partner,2025-10-26
+OPP00504,ACC0226,Renewable Project 0504,Prospecting,950270,60,2026-07-18,Rohan Mehta,Website,2026-10-11
+OPP00505,ACC0470,Renewable Project 0505,Proposal,15643675,0,2026-07-11,Kabir Singh,Cold Call,2026-05-18
+OPP00506,ACC0131,Renewable Project 0506,Qualification,4872942,20,2026-05-10,Ananya Rao,Partner,2026-08-13
+OPP00507,ACC0076,Renewable Project 0507,Proposal,9699168,100,2026-01-09,Diya Patel,Cold Call,2025-09-06
+OPP00508,ACC0476,Renewable Project 0508,Closed Lost,442458,0,2026-07-02,Diya Patel,Partner,2025-11-30
+OPP00509,ACC0286,Renewable Project 0509,Proposal,21746128,60,2026-02-04,Aarav Shah,LinkedIn,2026-01-21
+OPP00510,ACC0474,Renewable Project 0510,Closed Won,15950526,100,2026-06-26,Kabir Singh,Website,2025-10-15
+OPP00511,ACC0496,Renewable Project 0511,Negotiation,10562390,100,2026-05-04,Aarav Shah,LinkedIn,2026-02-07
+OPP00512,ACC0277,Renewable Project 0512,Qualification,13248017,0,2026-12-03,Diya Patel,Website,2026-01-09
+OPP00513,ACC0156,Renewable Project 0513,Proposal,4146937,40,2026-11-18,Diya Patel,Referral,2025-04-27
+OPP00514,ACC0248,Renewable Project 0514,Prospecting,16682899,20,2026-02-23,Kabir Singh,Partner,2026-08-01
+OPP00515,ACC0218,Renewable Project 0515,Qualification,5747963,20,2026-10-25,Ananya Rao,Referral,2025-07-24
+OPP00516,ACC0190,Renewable Project 0516,Negotiation,4352553,20,2026-06-20,Ananya Rao,Referral,2026-08-30
+OPP00517,ACC0417,Renewable Project 0517,Prospecting,11369911,80,2026-03-10,Kabir Singh,Website,2026-07-13
+OPP00518,ACC0469,Renewable Project 0518,Qualification,8684858,10,2026-01-23,Kabir Singh,LinkedIn,2025-07-04
+OPP00519,ACC0163,Renewable Project 0519,Proposal,12643802,80,2026-06-30,Aarav Shah,Cold Call,2026-11-30
+OPP00520,ACC0180,Renewable Project 0520,Closed Lost,13724284,0,2026-10-07,Kabir Singh,Website,2026-07-18
+OPP00521,ACC0034,Renewable Project 0521,Closed Won,9989458,100,2026-06-23,Ananya Rao,Cold Call,2025-01-28
+OPP00522,ACC0041,Renewable Project 0522,Closed Won,17502363,100,2026-11-26,Kabir Singh,Referral,2026-04-18
+OPP00523,ACC0307,Renewable Project 0523,Prospecting,14586194,10,2026-03-31,Aarav Shah,Cold Call,2025-08-03
+OPP00524,ACC0431,Renewable Project 0524,Closed Won,20044409,100,2026-12-17,Aarav Shah,LinkedIn,2026-03-25
+OPP00525,ACC0338,Renewable Project 0525,Closed Won,2362368,100,2026-08-26,Aarav Shah,Website,2025-10-26
+OPP00526,ACC0314,Renewable Project 0526,Negotiation,7068753,100,2026-12-23,Aarav Shah,LinkedIn,2025-03-12
+OPP00527,ACC0075,Renewable Project 0527,Closed Lost,1126336,0,2026-09-03,Rohan Mehta,LinkedIn,2026-02-23
+OPP00528,ACC0441,Renewable Project 0528,Qualification,12469023,80,2026-11-20,Kabir Singh,Website,2026-11-21
+OPP00529,ACC0279,Renewable Project 0529,Closed Lost,23463953,0,2026-04-04,Diya Patel,LinkedIn,2026-05-27
+OPP00530,ACC0176,Renewable Project 0530,Closed Lost,21925323,0,2026-03-11,Kabir Singh,Partner,2025-05-23
+OPP00531,ACC0384,Renewable Project 0531,Prospecting,6032197,40,2026-02-02,Rohan Mehta,Partner,2026-10-11
+OPP00532,ACC0150,Renewable Project 0532,Proposal,13567715,20,2026-08-23,Aarav Shah,Partner,2025-11-07
+OPP00533,ACC0273,Renewable Project 0533,Closed Lost,10923829,0,2026-01-19,Rohan Mehta,Cold Call,2025-09-05
+OPP00534,ACC0325,Renewable Project 0534,Prospecting,12148651,80,2026-05-31,Ananya Rao,LinkedIn,2025-09-16
+OPP00535,ACC0108,Renewable Project 0535,Negotiation,12947368,10,2026-04-14,Ananya Rao,Website,2026-11-06
+OPP00536,ACC0139,Renewable Project 0536,Closed Lost,12109039,0,2026-01-23,Kabir Singh,Website,2025-06-07
+OPP00537,ACC0350,Renewable Project 0537,Negotiation,13689753,0,2026-04-13,Kabir Singh,Cold Call,2026-03-10
+OPP00538,ACC0271,Renewable Project 0538,Qualification,21099083,20,2026-01-22,Diya Patel,Website,2026-01-22
+OPP00539,ACC0347,Renewable Project 0539,Negotiation,24138169,80,2026-06-11,Diya Patel,Partner,2025-03-17
+OPP00540,ACC0419,Renewable Project 0540,Qualification,15312752,0,2026-06-08,Ananya Rao,LinkedIn,2026-04-05
+OPP00541,ACC0289,Renewable Project 0541,Proposal,1668060,0,2026-09-21,Aarav Shah,Website,2026-09-05
+OPP00542,ACC0212,Renewable Project 0542,Prospecting,21255303,60,2026-07-23,Rohan Mehta,Website,2026-05-06
+OPP00543,ACC0381,Renewable Project 0543,Negotiation,21255672,40,2026-10-06,Diya Patel,Referral,2026-08-20
+OPP00544,ACC0272,Renewable Project 0544,Proposal,16561669,20,2026-08-31,Diya Patel,Referral,2026-02-15
+OPP00545,ACC0418,Renewable Project 0545,Closed Won,4889022,100,2026-05-10,Aarav Shah,Referral,2026-07-02
+OPP00546,ACC0066,Renewable Project 0546,Negotiation,22823476,0,2026-01-19,Aarav Shah,LinkedIn,2026-06-03
+OPP00547,ACC0483,Renewable Project 0547,Negotiation,8787333,60,2026-11-28,Kabir Singh,Partner,2026-03-05
+OPP00548,ACC0424,Renewable Project 0548,Negotiation,6247804,80,2026-04-08,Rohan Mehta,Partner,2026-07-11
+OPP00549,ACC0248,Renewable Project 0549,Prospecting,19295909,0,2026-05-27,Aarav Shah,Partner,2025-02-07
+OPP00550,ACC0156,Renewable Project 0550,Negotiation,20951368,40,2026-07-02,Diya Patel,LinkedIn,2026-01-04
+OPP00551,ACC0047,Renewable Project 0551,Qualification,24715875,10,2026-01-25,Diya Patel,LinkedIn,2026-07-04
+OPP00552,ACC0423,Renewable Project 0552,Closed Lost,17712554,0,2026-12-02,Ananya Rao,Referral,2026-09-01
+OPP00553,ACC0454,Renewable Project 0553,Prospecting,20529631,80,2026-06-19,Aarav Shah,Website,2026-10-16
+OPP00554,ACC0201,Renewable Project 0554,Proposal,23361841,20,2026-05-20,Kabir Singh,Cold Call,2025-03-29
+OPP00555,ACC0148,Renewable Project 0555,Negotiation,16420143,0,2026-03-05,Rohan Mehta,Cold Call,2025-04-22
+OPP00556,ACC0124,Renewable Project 0556,Proposal,8693353,20,2026-07-08,Kabir Singh,Website,2025-09-12
+OPP00557,ACC0001,Renewable Project 0557,Prospecting,1933032,10,2026-08-12,Diya Patel,Referral,2026-11-05
+OPP00558,ACC0456,Renewable Project 0558,Negotiation,22259867,0,2026-07-24,Kabir Singh,Website,2026-11-12
+OPP00559,ACC0247,Renewable Project 0559,Negotiation,16770615,100,2026-08-14,Diya Patel,Website,2025-12-30
+OPP00560,ACC0343,Renewable Project 0560,Closed Won,6204632,100,2026-07-17,Diya Patel,Cold Call,2025-06-20
+OPP00561,ACC0128,Renewable Project 0561,Proposal,19145435,100,2026-06-23,Diya Patel,Referral,2026-10-25
+OPP00562,ACC0191,Renewable Project 0562,Negotiation,19175401,80,2026-04-06,Diya Patel,LinkedIn,2026-09-20
+OPP00563,ACC0067,Renewable Project 0563,Proposal,24064665,20,2026-09-12,Diya Patel,Cold Call,2025-02-15
+OPP00564,ACC0004,Renewable Project 0564,Negotiation,15169519,40,2026-12-21,Ananya Rao,LinkedIn,2026-07-31
+OPP00565,ACC0442,Renewable Project 0565,Negotiation,9140872,0,2026-09-12,Kabir Singh,Referral,2026-10-23
+OPP00566,ACC0409,Renewable Project 0566,Proposal,3596145,40,2026-07-08,Ananya Rao,Website,2026-11-25
+OPP00567,ACC0303,Renewable Project 0567,Qualification,19211171,0,2026-09-23,Ananya Rao,Partner,2026-10-25
+OPP00568,ACC0294,Renewable Project 0568,Prospecting,17507025,80,2026-05-17,Aarav Shah,Partner,2026-02-14
+OPP00569,ACC0143,Renewable Project 0569,Qualification,19677648,20,2026-02-12,Aarav Shah,Referral,2025-12-06
+OPP00570,ACC0191,Renewable Project 0570,Prospecting,4425282,10,2026-08-06,Aarav Shah,Partner,2026-03-17
+OPP00571,ACC0021,Renewable Project 0571,Proposal,5705483,10,2026-02-10,Rohan Mehta,LinkedIn,2025-04-19
+OPP00572,ACC0227,Renewable Project 0572,Negotiation,23891763,10,2026-08-09,Aarav Shah,Partner,2025-01-11
+OPP00573,ACC0313,Renewable Project 0573,Qualification,12156455,0,2026-11-05,Kabir Singh,Referral,2025-04-11
+OPP00574,ACC0117,Renewable Project 0574,Closed Lost,2017413,0,2026-04-03,Ananya Rao,Referral,2025-09-22
+OPP00575,ACC0437,Renewable Project 0575,Prospecting,2823697,40,2026-10-07,Kabir Singh,LinkedIn,2025-08-16
+OPP00576,ACC0302,Renewable Project 0576,Closed Won,3850952,100,2026-05-31,Aarav Shah,Partner,2026-06-07
+OPP00577,ACC0500,Renewable Project 0577,Negotiation,18998493,0,2026-06-14,Rohan Mehta,Partner,2026-06-16
+OPP00578,ACC0142,Renewable Project 0578,Proposal,15461804,20,2026-02-22,Rohan Mehta,Website,2026-07-26
+OPP00579,ACC0484,Renewable Project 0579,Prospecting,5796510,40,2026-02-10,Ananya Rao,Cold Call,2026-08-18
+OPP00580,ACC0460,Renewable Project 0580,Negotiation,8146403,0,2026-06-17,Kabir Singh,Referral,2026-08-13
+OPP00581,ACC0401,Renewable Project 0581,Proposal,6347020,10,2026-12-05,Diya Patel,Website,2025-08-15
+OPP00582,ACC0039,Renewable Project 0582,Closed Lost,5604342,0,2026-06-01,Kabir Singh,Referral,2026-04-02
+OPP00583,ACC0393,Renewable Project 0583,Negotiation,1446311,80,2026-06-06,Aarav Shah,Website,2026-01-19
+OPP00584,ACC0355,Renewable Project 0584,Closed Lost,14760996,0,2026-08-17,Diya Patel,Cold Call,2026-02-05
+OPP00585,ACC0252,Renewable Project 0585,Qualification,17169373,60,2026-11-05,Rohan Mehta,Website,2026-04-20
+OPP00586,ACC0333,Renewable Project 0586,Closed Won,16926708,100,2026-08-07,Ananya Rao,Referral,2026-11-27
+OPP00587,ACC0207,Renewable Project 0587,Negotiation,10925927,0,2026-03-27,Ananya Rao,Partner,2026-08-26
+OPP00588,ACC0210,Renewable Project 0588,Closed Won,21815325,100,2026-12-20,Rohan Mehta,Referral,2026-05-28
+OPP00589,ACC0115,Renewable Project 0589,Qualification,14558001,0,2026-08-16,Aarav Shah,LinkedIn,2025-06-04
+OPP00590,ACC0225,Renewable Project 0590,Negotiation,14017807,20,2026-06-29,Rohan Mehta,LinkedIn,2025-12-20
+OPP00591,ACC0134,Renewable Project 0591,Proposal,15858121,20,2026-08-17,Aarav Shah,LinkedIn,2025-01-26
+OPP00592,ACC0251,Renewable Project 0592,Closed Won,1712603,100,2026-01-22,Diya Patel,LinkedIn,2026-05-10
+OPP00593,ACC0219,Renewable Project 0593,Qualification,9913637,60,2026-06-30,Rohan Mehta,Cold Call,2025-04-18
+OPP00594,ACC0407,Renewable Project 0594,Closed Won,11659399,100,2026-11-11,Aarav Shah,Partner,2025-10-30
+OPP00595,ACC0443,Renewable Project 0595,Prospecting,386645,100,2026-08-11,Diya Patel,Partner,2026-03-02
+OPP00596,ACC0091,Renewable Project 0596,Closed Won,16490675,100,2026-05-21,Rohan Mehta,Referral,2025-03-29
+OPP00597,ACC0354,Renewable Project 0597,Closed Won,18679347,100,2026-11-24,Ananya Rao,Website,2025-04-29
+OPP00598,ACC0376,Renewable Project 0598,Closed Won,1436837,100,2026-01-30,Rohan Mehta,Referral,2025-05-26
+OPP00599,ACC0046,Renewable Project 0599,Proposal,8980829,20,2026-02-08,Kabir Singh,Referral,2025-12-23
+OPP00600,ACC0038,Renewable Project 0600,Proposal,15366926,40,2026-12-10,Rohan Mehta,Referral,2025-11-16
+OPP00601,ACC0142,Renewable Project 0601,Closed Lost,11074527,0,2026-11-23,Kabir Singh,Referral,2025-12-18
+OPP00602,ACC0100,Renewable Project 0602,Qualification,9818188,0,2026-07-27,Diya Patel,Partner,2026-04-12
+OPP00603,ACC0328,Renewable Project 0603,Negotiation,8095219,20,2026-07-06,Rohan Mehta,Website,2025-07-31
+OPP00604,ACC0190,Renewable Project 0604,Negotiation,17080903,40,2026-09-20,Diya Patel,Referral,2026-06-18
+OPP00605,ACC0035,Renewable Project 0605,Closed Won,13687656,100,2026-12-14,Diya Patel,Partner,2026-05-10
+OPP00606,ACC0147,Renewable Project 0606,Qualification,13989103,10,2026-03-23,Aarav Shah,Referral,2025-12-23
+OPP00607,ACC0030,Renewable Project 0607,Negotiation,19517488,0,2026-01-16,Diya Patel,LinkedIn,2026-05-03
+OPP00608,ACC0334,Renewable Project 0608,Closed Won,7093308,100,2026-03-15,Diya Patel,Referral,2025-04-10
+OPP00609,ACC0084,Renewable Project 0609,Prospecting,22200611,40,2026-11-08,Rohan Mehta,Referral,2026-03-25
+OPP00610,ACC0369,Renewable Project 0610,Closed Lost,2879137,0,2026-12-14,Rohan Mehta,Cold Call,2026-04-09
+OPP00611,ACC0281,Renewable Project 0611,Prospecting,13437365,10,2026-08-13,Ananya Rao,LinkedIn,2025-11-23
+OPP00612,ACC0424,Renewable Project 0612,Proposal,15864614,100,2026-01-18,Aarav Shah,Website,2025-03-10
+OPP00613,ACC0344,Renewable Project 0613,Prospecting,5026415,40,2026-03-06,Diya Patel,Referral,2025-11-04
+OPP00614,ACC0270,Renewable Project 0614,Prospecting,15463967,20,2026-02-04,Aarav Shah,Website,2025-02-15
+OPP00615,ACC0154,Renewable Project 0615,Closed Lost,10609748,0,2026-05-01,Kabir Singh,LinkedIn,2025-04-28
+OPP00616,ACC0102,Renewable Project 0616,Proposal,24235603,20,2026-11-27,Diya Patel,Referral,2025-01-24
+OPP00617,ACC0215,Renewable Project 0617,Proposal,23919396,0,2026-07-07,Aarav Shah,Cold Call,2025-12-18
+OPP00618,ACC0150,Renewable Project 0618,Qualification,4111607,60,2026-07-05,Ananya Rao,Partner,2026-10-26
+OPP00619,ACC0432,Renewable Project 0619,Negotiation,12167042,20,2026-07-16,Ananya Rao,Cold Call,2025-04-22
+OPP00620,ACC0083,Renewable Project 0620,Negotiation,21151606,0,2026-10-18,Diya Patel,Cold Call,2026-11-25
+OPP00621,ACC0110,Renewable Project 0621,Proposal,2906222,80,2026-01-17,Kabir Singh,Partner,2025-06-18
+OPP00622,ACC0435,Renewable Project 0622,Qualification,14884701,0,2026-11-06,Ananya Rao,Partner,2025-09-07
+OPP00623,ACC0387,Renewable Project 0623,Closed Won,9765717,100,2026-03-20,Ananya Rao,Partner,2026-06-13
+OPP00624,ACC0426,Renewable Project 0624,Proposal,21461531,0,2026-12-14,Kabir Singh,Referral,2025-06-28
+OPP00625,ACC0275,Renewable Project 0625,Proposal,14070815,60,2026-08-19,Aarav Shah,Website,2026-07-20
+OPP00626,ACC0201,Renewable Project 0626,Qualification,18580960,100,2026-07-09,Ananya Rao,Website,2025-06-13
+OPP00627,ACC0284,Renewable Project 0627,Closed Won,4516988,100,2026-07-10,Rohan Mehta,Partner,2025-12-05
+OPP00628,ACC0468,Renewable Project 0628,Proposal,5943014,20,2026-08-16,Ananya Rao,Cold Call,2026-07-28
+OPP00629,ACC0173,Renewable Project 0629,Proposal,8371485,10,2026-02-09,Aarav Shah,LinkedIn,2026-03-13
+OPP00630,ACC0327,Renewable Project 0630,Qualification,10426828,40,2026-10-21,Aarav Shah,Partner,2026-04-19
+OPP00631,ACC0206,Renewable Project 0631,Closed Lost,5709501,0,2026-03-12,Diya Patel,Cold Call,2025-08-26
+OPP00632,ACC0063,Renewable Project 0632,Qualification,7825327,10,2026-09-29,Rohan Mehta,Cold Call,2026-02-19
+OPP00633,ACC0073,Renewable Project 0633,Closed Won,4263582,100,2026-07-07,Aarav Shah,Referral,2026-10-07
+OPP00634,ACC0251,Renewable Project 0634,Proposal,3122875,40,2026-07-23,Kabir Singh,Referral,2025-07-08
+OPP00635,ACC0124,Renewable Project 0635,Qualification,10468896,80,2026-06-10,Rohan Mehta,Website,2025-07-10
+OPP00636,ACC0375,Renewable Project 0636,Closed Won,14824248,100,2026-11-29,Rohan Mehta,Website,2026-10-18
+OPP00637,ACC0121,Renewable Project 0637,Qualification,18868862,10,2026-05-23,Kabir Singh,LinkedIn,2026-11-05
+OPP00638,ACC0275,Renewable Project 0638,Closed Won,6050545,100,2026-05-08,Ananya Rao,LinkedIn,2026-03-19
+OPP00639,ACC0431,Renewable Project 0639,Closed Lost,24997780,0,2026-02-28,Kabir Singh,LinkedIn,2026-02-10
+OPP00640,ACC0500,Renewable Project 0640,Closed Won,8288508,100,2026-01-14,Kabir Singh,LinkedIn,2025-01-30
+OPP00641,ACC0398,Renewable Project 0641,Prospecting,15884202,10,2026-04-06,Ananya Rao,Cold Call,2026-09-21
+OPP00642,ACC0120,Renewable Project 0642,Closed Won,15667715,100,2026-09-13,Ananya Rao,Cold Call,2025-07-22
+OPP00643,ACC0422,Renewable Project 0643,Proposal,18623462,10,2026-09-23,Ananya Rao,Website,2026-04-06
+OPP00644,ACC0437,Renewable Project 0644,Closed Won,10457847,100,2026-07-18,Ananya Rao,Referral,2026-08-30
+OPP00645,ACC0317,Renewable Project 0645,Negotiation,8444253,10,2026-10-15,Ananya Rao,Referral,2026-03-16
+OPP00646,ACC0164,Renewable Project 0646,Closed Won,4678622,100,2026-03-02,Kabir Singh,Partner,2026-02-03
+OPP00647,ACC0424,Renewable Project 0647,Proposal,2719930,100,2026-05-15,Diya Patel,Cold Call,2025-01-05
+OPP00648,ACC0465,Renewable Project 0648,Proposal,381936,10,2026-05-14,Diya Patel,LinkedIn,2025-08-08
+OPP00649,ACC0286,Renewable Project 0649,Prospecting,5402030,60,2026-12-27,Aarav Shah,LinkedIn,2025-07-30
+OPP00650,ACC0265,Renewable Project 0650,Closed Won,10618354,100,2026-08-17,Diya Patel,Partner,2025-10-13
+OPP00651,ACC0320,Renewable Project 0651,Proposal,21869472,10,2026-04-20,Diya Patel,Referral,2025-03-06
+OPP00652,ACC0161,Renewable Project 0652,Proposal,19497186,80,2026-11-10,Kabir Singh,LinkedIn,2026-08-15
+OPP00653,ACC0376,Renewable Project 0653,Closed Won,22089797,100,2026-05-27,Ananya Rao,Referral,2025-04-15
+OPP00654,ACC0308,Renewable Project 0654,Negotiation,5562470,100,2026-12-22,Ananya Rao,Partner,2026-07-04
+OPP00655,ACC0089,Renewable Project 0655,Qualification,12174255,20,2026-09-09,Kabir Singh,Referral,2025-07-11
+OPP00656,ACC0142,Renewable Project 0656,Negotiation,16482332,40,2026-04-13,Diya Patel,Referral,2026-01-10
+OPP00657,ACC0203,Renewable Project 0657,Proposal,19605898,80,2026-03-04,Kabir Singh,Referral,2025-11-30
+OPP00658,ACC0309,Renewable Project 0658,Proposal,14397283,80,2026-03-11,Aarav Shah,LinkedIn,2025-07-21
+OPP00659,ACC0227,Renewable Project 0659,Prospecting,14186930,20,2026-02-07,Ananya Rao,Website,2026-04-14
+OPP00660,ACC0489,Renewable Project 0660,Qualification,1754900,0,2026-08-20,Rohan Mehta,Cold Call,2025-04-27
+OPP00661,ACC0443,Renewable Project 0661,Qualification,8830504,80,2026-03-30,Aarav Shah,Referral,2025-09-26
+OPP00662,ACC0334,Renewable Project 0662,Closed Won,5533422,100,2026-08-16,Aarav Shah,Referral,2026-11-18
+OPP00663,ACC0222,Renewable Project 0663,Prospecting,21634981,80,2026-02-14,Kabir Singh,Referral,2026-05-17
+OPP00664,ACC0041,Renewable Project 0664,Proposal,9721937,10,2026-12-16,Diya Patel,Website,2026-06-25
+OPP00665,ACC0196,Renewable Project 0665,Closed Lost,24184892,0,2026-06-13,Ananya Rao,Partner,2026-10-17
+OPP00666,ACC0068,Renewable Project 0666,Prospecting,19407828,20,2026-12-08,Rohan Mehta,LinkedIn,2025-11-17
+OPP00667,ACC0476,Renewable Project 0667,Proposal,5469574,60,2026-06-27,Aarav Shah,Website,2026-09-04
+OPP00668,ACC0264,Renewable Project 0668,Closed Won,15217424,100,2026-12-30,Rohan Mehta,Referral,2026-02-02
+OPP00669,ACC0002,Renewable Project 0669,Closed Lost,10637155,0,2026-02-03,Diya Patel,Website,2026-09-18
+OPP00670,ACC0361,Renewable Project 0670,Closed Won,22596667,100,2026-10-09,Diya Patel,Website,2026-02-06
+OPP00671,ACC0125,Renewable Project 0671,Closed Won,12683238,100,2026-10-05,Rohan Mehta,Website,2026-08-25
+OPP00672,ACC0110,Renewable Project 0672,Closed Won,12763887,100,2026-05-29,Ananya Rao,Partner,2025-04-27
+OPP00673,ACC0086,Renewable Project 0673,Proposal,21819098,100,2026-06-03,Diya Patel,Cold Call,2025-12-23
+OPP00674,ACC0425,Renewable Project 0674,Closed Won,7112758,100,2026-03-22,Rohan Mehta,LinkedIn,2025-12-27
+OPP00675,ACC0120,Renewable Project 0675,Prospecting,12968062,80,2026-12-31,Aarav Shah,Partner,2026-04-14
+OPP00676,ACC0127,Renewable Project 0676,Closed Lost,1245893,0,2026-12-30,Rohan Mehta,Partner,2026-09-25
+OPP00677,ACC0255,Renewable Project 0677,Proposal,2920492,60,2026-12-25,Rohan Mehta,Cold Call,2025-06-26
+OPP00678,ACC0183,Renewable Project 0678,Negotiation,7604421,20,2026-11-23,Kabir Singh,Partner,2026-11-21
+OPP00679,ACC0016,Renewable Project 0679,Qualification,14473887,40,2026-03-31,Diya Patel,Website,2025-11-01
+OPP00680,ACC0477,Renewable Project 0680,Closed Won,14772978,100,2026-07-05,Ananya Rao,Website,2026-09-22
+OPP00681,ACC0062,Renewable Project 0681,Prospecting,3227299,0,2026-09-18,Ananya Rao,Referral,2026-08-28
+OPP00682,ACC0369,Renewable Project 0682,Closed Won,19961533,100,2026-04-25,Kabir Singh,Partner,2025-03-28
+OPP00683,ACC0432,Renewable Project 0683,Closed Won,12605522,100,2026-03-04,Ananya Rao,Referral,2026-11-20
+OPP00684,ACC0158,Renewable Project 0684,Qualification,4787454,10,2026-04-13,Rohan Mehta,LinkedIn,2025-05-18
+OPP00685,ACC0268,Renewable Project 0685,Closed Won,18573280,100,2026-03-13,Kabir Singh,Website,2025-11-17
+OPP00686,ACC0035,Renewable Project 0686,Closed Won,20267857,100,2026-05-02,Aarav Shah,LinkedIn,2025-05-01
+OPP00687,ACC0267,Renewable Project 0687,Negotiation,2965548,40,2026-09-10,Diya Patel,Cold Call,2025-09-02
+OPP00688,ACC0064,Renewable Project 0688,Proposal,1029091,0,2026-01-14,Diya Patel,Website,2025-11-09
+OPP00689,ACC0494,Renewable Project 0689,Qualification,11005397,60,2026-07-04,Diya Patel,LinkedIn,2025-04-30
+OPP00690,ACC0050,Renewable Project 0690,Qualification,12015788,80,2026-10-11,Rohan Mehta,Cold Call,2025-07-07
+OPP00691,ACC0469,Renewable Project 0691,Qualification,1956930,0,2026-10-21,Aarav Shah,LinkedIn,2026-01-18
+OPP00692,ACC0255,Renewable Project 0692,Closed Lost,22994736,0,2026-07-08,Kabir Singh,Cold Call,2025-05-25
+OPP00693,ACC0149,Renewable Project 0693,Prospecting,17992011,20,2026-08-28,Kabir Singh,Cold Call,2026-06-08
+OPP00694,ACC0325,Renewable Project 0694,Closed Won,14534450,100,2026-10-10,Diya Patel,Website,2026-02-02
+OPP00695,ACC0304,Renewable Project 0695,Proposal,11221844,20,2026-03-08,Aarav Shah,Referral,2026-03-05
+OPP00696,ACC0276,Renewable Project 0696,Proposal,1828458,10,2026-11-10,Aarav Shah,Cold Call,2026-09-03
+OPP00697,ACC0357,Renewable Project 0697,Closed Won,10448379,100,2026-02-14,Aarav Shah,Cold Call,2025-05-22
+OPP00698,ACC0451,Renewable Project 0698,Closed Won,10258787,100,2026-02-03,Ananya Rao,Website,2026-08-12
+OPP00699,ACC0172,Renewable Project 0699,Proposal,23009020,100,2026-06-08,Ananya Rao,Referral,2026-01-28
+OPP00700,ACC0417,Renewable Project 0700,Proposal,15162584,60,2026-07-23,Diya Patel,Partner,2026-03-10
+OPP00701,ACC0201,Renewable Project 0701,Proposal,24610707,10,2026-09-03,Aarav Shah,Partner,2025-07-10
+OPP00702,ACC0445,Renewable Project 0702,Prospecting,17699202,20,2026-09-27,Aarav Shah,Referral,2026-05-14
+OPP00703,ACC0393,Renewable Project 0703,Qualification,10973090,80,2026-07-30,Kabir Singh,LinkedIn,2026-10-13
+OPP00704,ACC0324,Renewable Project 0704,Proposal,16084213,40,2026-07-29,Kabir Singh,Website,2026-07-05
+OPP00705,ACC0035,Renewable Project 0705,Proposal,8776508,20,2026-10-22,Diya Patel,Referral,2026-10-23
+OPP00706,ACC0465,Renewable Project 0706,Closed Won,8095772,100,2026-02-07,Aarav Shah,Partner,2025-06-27
+OPP00707,ACC0482,Renewable Project 0707,Proposal,9922891,20,2026-03-06,Diya Patel,Cold Call,2026-07-23
+OPP00708,ACC0216,Renewable Project 0708,Proposal,8298056,40,2026-06-12,Kabir Singh,Partner,2025-06-20
+OPP00709,ACC0480,Renewable Project 0709,Proposal,14386405,10,2026-11-25,Kabir Singh,Cold Call,2026-05-17
+OPP00710,ACC0065,Renewable Project 0710,Closed Won,12457579,100,2026-02-07,Ananya Rao,Website,2025-10-23
+OPP00711,ACC0008,Renewable Project 0711,Closed Won,24017091,100,2026-08-19,Diya Patel,Cold Call,2025-05-24
+OPP00712,ACC0301,Renewable Project 0712,Proposal,4258146,60,2026-08-27,Diya Patel,Referral,2025-07-11
+OPP00713,ACC0343,Renewable Project 0713,Closed Won,2611331,100,2026-12-15,Aarav Shah,Cold Call,2025-11-19
+OPP00714,ACC0431,Renewable Project 0714,Qualification,18185559,0,2026-09-22,Aarav Shah,LinkedIn,2026-04-07
+OPP00715,ACC0424,Renewable Project 0715,Negotiation,11169721,40,2026-06-26,Ananya Rao,Referral,2026-09-27
+OPP00716,ACC0332,Renewable Project 0716,Proposal,791529,40,2026-03-07,Rohan Mehta,Website,2025-02-24
+OPP00717,ACC0438,Renewable Project 0717,Proposal,4598530,10,2026-10-10,Rohan Mehta,Referral,2026-01-03
+OPP00718,ACC0076,Renewable Project 0718,Closed Won,8533161,100,2026-11-24,Rohan Mehta,LinkedIn,2025-01-10
+OPP00719,ACC0174,Renewable Project 0719,Closed Won,5406758,100,2026-10-28,Diya Patel,Website,2026-05-12
+OPP00720,ACC0047,Renewable Project 0720,Prospecting,19180764,40,2026-04-04,Diya Patel,Partner,2025-05-20
+OPP00721,ACC0015,Renewable Project 0721,Negotiation,10179627,60,2026-03-08,Kabir Singh,LinkedIn,2025-07-19
+OPP00722,ACC0361,Renewable Project 0722,Negotiation,656547,60,2026-08-10,Diya Patel,Website,2026-01-29
+OPP00723,ACC0147,Renewable Project 0723,Prospecting,15125063,80,2026-09-15,Diya Patel,Cold Call,2026-07-30
+OPP00724,ACC0026,Renewable Project 0724,Qualification,10297698,100,2026-01-29,Diya Patel,Referral,2026-06-02
+OPP00725,ACC0308,Renewable Project 0725,Qualification,18684799,0,2026-03-05,Ananya Rao,Website,2026-10-31
+OPP00726,ACC0093,Renewable Project 0726,Qualification,17090230,100,2026-09-23,Diya Patel,Referral,2026-05-22
+OPP00727,ACC0406,Renewable Project 0727,Qualification,23504222,100,2026-03-20,Aarav Shah,Cold Call,2026-02-23
+OPP00728,ACC0232,Renewable Project 0728,Qualification,22937710,60,2026-06-05,Aarav Shah,Website,2026-05-19
+OPP00729,ACC0021,Renewable Project 0729,Qualification,18262598,80,2026-03-26,Kabir Singh,Partner,2026-03-02
+OPP00730,ACC0307,Renewable Project 0730,Closed Won,5478298,100,2026-03-24,Ananya Rao,LinkedIn,2026-03-31
+OPP00731,ACC0038,Renewable Project 0731,Negotiation,21560105,100,2026-06-15,Aarav Shah,Website,2026-05-16
+OPP00732,ACC0276,Renewable Project 0732,Closed Lost,12521114,0,2026-12-30,Ananya Rao,Cold Call,2025-06-21
+OPP00733,ACC0157,Renewable Project 0733,Proposal,11058101,10,2026-04-26,Ananya Rao,Website,2025-03-26
+OPP00734,ACC0179,Renewable Project 0734,Closed Won,8025679,100,2026-06-27,Kabir Singh,Referral,2026-08-02
+OPP00735,ACC0132,Renewable Project 0735,Closed Won,3382293,100,2026-09-23,Ananya Rao,Website,2025-02-01
+OPP00736,ACC0311,Renewable Project 0736,Negotiation,10179645,100,2026-05-26,Diya Patel,Partner,2025-08-14
+OPP00737,ACC0455,Renewable Project 0737,Proposal,21059587,20,2026-02-10,Ananya Rao,Website,2025-10-27
+OPP00738,ACC0348,Renewable Project 0738,Closed Won,13493109,100,2026-05-09,Kabir Singh,LinkedIn,2025-02-03
+OPP00739,ACC0028,Renewable Project 0739,Qualification,19629568,0,2026-04-11,Kabir Singh,Website,2025-10-09
+OPP00740,ACC0260,Renewable Project 0740,Qualification,18559033,60,2026-11-22,Kabir Singh,Referral,2025-08-19
+OPP00741,ACC0406,Renewable Project 0741,Negotiation,23795051,100,2026-10-10,Aarav Shah,Website,2026-07-05
+OPP00742,ACC0076,Renewable Project 0742,Negotiation,2265074,60,2026-05-21,Diya Patel,Partner,2025-10-23
+OPP00743,ACC0429,Renewable Project 0743,Prospecting,22742391,0,2026-03-06,Aarav Shah,Cold Call,2025-06-22
+OPP00744,ACC0067,Renewable Project 0744,Closed Lost,24773079,0,2026-11-17,Rohan Mehta,Website,2026-04-14
+OPP00745,ACC0342,Renewable Project 0745,Negotiation,21747274,100,2026-06-05,Diya Patel,Website,2026-08-03
+OPP00746,ACC0492,Renewable Project 0746,Proposal,12601539,40,2026-11-11,Ananya Rao,LinkedIn,2026-05-23
+OPP00747,ACC0194,Renewable Project 0747,Closed Lost,15966213,0,2026-10-01,Kabir Singh,Partner,2026-07-17
+OPP00748,ACC0472,Renewable Project 0748,Proposal,13178942,20,2026-02-17,Rohan Mehta,Cold Call,2026-06-08
+OPP00749,ACC0162,Renewable Project 0749,Closed Lost,23646727,0,2026-09-15,Diya Patel,Referral,2025-04-26
+OPP00750,ACC0347,Renewable Project 0750,Proposal,18829718,0,2026-11-25,Aarav Shah,Website,2026-08-10
+OPP00751,ACC0439,Renewable Project 0751,Prospecting,1712538,10,2026-03-28,Kabir Singh,Cold Call,2025-04-27
+OPP00752,ACC0361,Renewable Project 0752,Closed Won,6629878,100,2026-10-31,Aarav Shah,Referral,2025-10-02
+OPP00753,ACC0257,Renewable Project 0753,Negotiation,22773196,10,2026-10-25,Diya Patel,Partner,2026-07-11
+OPP00754,ACC0072,Renewable Project 0754,Closed Won,19054035,100,2026-03-20,Diya Patel,Partner,2026-01-11
+OPP00755,ACC0087,Renewable Project 0755,Closed Lost,10713128,0,2026-03-29,Rohan Mehta,Cold Call,2026-07-10
+OPP00756,ACC0422,Renewable Project 0756,Closed Won,22237211,100,2026-12-04,Ananya Rao,Referral,2025-02-12
+OPP00757,ACC0262,Renewable Project 0757,Negotiation,20961269,40,2026-11-16,Aarav Shah,Partner,2026-03-28
+OPP00758,ACC0214,Renewable Project 0758,Closed Won,7882749,100,2026-11-06,Rohan Mehta,Cold Call,2026-07-14
+OPP00759,ACC0153,Renewable Project 0759,Negotiation,6114075,60,2026-06-22,Kabir Singh,Partner,2025-08-12
+OPP00760,ACC0210,Renewable Project 0760,Proposal,17759938,80,2026-10-16,Ananya Rao,Partner,2026-03-12
+OPP00761,ACC0401,Renewable Project 0761,Closed Won,22107908,100,2026-01-22,Rohan Mehta,Partner,2025-04-15
+OPP00762,ACC0061,Renewable Project 0762,Qualification,23052477,40,2026-01-15,Aarav Shah,LinkedIn,2026-11-01
+OPP00763,ACC0268,Renewable Project 0763,Closed Won,14308071,100,2026-02-11,Diya Patel,Referral,2025-09-11
+OPP00764,ACC0262,Renewable Project 0764,Closed Won,9839455,100,2026-01-24,Kabir Singh,Cold Call,2025-11-01
+OPP00765,ACC0218,Renewable Project 0765,Closed Won,9672712,100,2026-11-25,Aarav Shah,Cold Call,2025-02-03
+OPP00766,ACC0283,Renewable Project 0766,Negotiation,4125416,100,2026-10-23,Ananya Rao,Referral,2026-04-06
+OPP00767,ACC0136,Renewable Project 0767,Closed Won,22065676,100,2026-05-16,Ananya Rao,Referral,2025-09-27
+OPP00768,ACC0467,Renewable Project 0768,Proposal,14110792,60,2026-11-30,Diya Patel,Referral,2025-12-23
+OPP00769,ACC0380,Renewable Project 0769,Closed Won,24344835,100,2026-04-18,Diya Patel,Referral,2025-03-31
+OPP00770,ACC0362,Renewable Project 0770,Qualification,16518917,60,2026-10-20,Kabir Singh,Website,2026-03-26
+OPP00771,ACC0449,Renewable Project 0771,Prospecting,13648275,10,2026-08-02,Kabir Singh,Cold Call,2025-05-01
+OPP00772,ACC0441,Renewable Project 0772,Qualification,23065818,80,2026-11-13,Diya Patel,Website,2025-08-31
+OPP00773,ACC0093,Renewable Project 0773,Proposal,4351599,100,2026-11-24,Diya Patel,Partner,2025-08-03
+OPP00774,ACC0109,Renewable Project 0774,Proposal,18417814,100,2026-01-16,Ananya Rao,Partner,2026-08-26
+OPP00775,ACC0241,Renewable Project 0775,Closed Won,4796925,100,2026-09-12,Diya Patel,Cold Call,2025-12-26
+OPP00776,ACC0355,Renewable Project 0776,Proposal,11208457,60,2026-11-18,Rohan Mehta,Partner,2026-09-17
+OPP00777,ACC0424,Renewable Project 0777,Proposal,12434923,20,2026-10-07,Aarav Shah,Referral,2026-10-10
+OPP00778,ACC0142,Renewable Project 0778,Prospecting,21907013,80,2026-05-29,Diya Patel,Website,2026-03-15
+OPP00779,ACC0291,Renewable Project 0779,Proposal,15698040,60,2026-11-25,Kabir Singh,Referral,2025-06-19
+OPP00780,ACC0432,Renewable Project 0780,Negotiation,4025702,60,2026-06-04,Rohan Mehta,Partner,2026-09-23
+OPP00781,ACC0237,Renewable Project 0781,Prospecting,4340284,20,2026-09-05,Kabir Singh,Website,2025-05-23
+OPP00782,ACC0340,Renewable Project 0782,Qualification,14250918,20,2026-05-06,Rohan Mehta,Referral,2025-07-31
+OPP00783,ACC0312,Renewable Project 0783,Qualification,23797377,10,2026-12-17,Diya Patel,Cold Call,2025-07-31
+OPP00784,ACC0177,Renewable Project 0784,Prospecting,7148410,0,2026-07-27,Aarav Shah,Referral,2025-03-02
+OPP00785,ACC0141,Renewable Project 0785,Proposal,2705918,0,2026-06-02,Kabir Singh,Partner,2026-08-07
+OPP00786,ACC0189,Renewable Project 0786,Qualification,8303048,80,2026-08-21,Rohan Mehta,Website,2025-12-26
+OPP00787,ACC0486,Renewable Project 0787,Closed Won,12444329,100,2026-02-07,Ananya Rao,Cold Call,2026-06-30
+OPP00788,ACC0049,Renewable Project 0788,Closed Won,14292008,100,2026-12-19,Diya Patel,Website,2025-10-15
+OPP00789,ACC0302,Renewable Project 0789,Negotiation,14714466,100,2026-01-31,Aarav Shah,Cold Call,2026-09-04
+OPP00790,ACC0369,Renewable Project 0790,Closed Lost,8797085,0,2026-03-22,Diya Patel,Website,2026-07-06
+OPP00791,ACC0190,Renewable Project 0791,Proposal,24615389,20,2026-08-14,Ananya Rao,Partner,2025-06-22
+OPP00792,ACC0136,Renewable Project 0792,Proposal,8205229,60,2026-08-01,Aarav Shah,Cold Call,2025-11-28
+OPP00793,ACC0043,Renewable Project 0793,Closed Lost,24138144,0,2026-09-05,Ananya Rao,LinkedIn,2025-10-27
+OPP00794,ACC0404,Renewable Project 0794,Qualification,20757586,40,2026-08-26,Diya Patel,Website,2025-10-24
+OPP00795,ACC0380,Renewable Project 0795,Closed Lost,20715389,0,2026-04-15,Rohan Mehta,Website,2026-08-10
+OPP00796,ACC0353,Renewable Project 0796,Prospecting,13848109,40,2026-06-24,Diya Patel,Referral,2025-10-01
+OPP00797,ACC0090,Renewable Project 0797,Proposal,15489667,0,2026-11-07,Diya Patel,Cold Call,2026-06-11
+OPP00798,ACC0295,Renewable Project 0798,Prospecting,9985260,60,2026-03-15,Diya Patel,LinkedIn,2026-11-27
+OPP00799,ACC0341,Renewable Project 0799,Closed Won,23733052,100,2026-06-10,Kabir Singh,Partner,2025-04-08
+OPP00800,ACC0245,Renewable Project 0800,Negotiation,2230407,60,2026-06-13,Ananya Rao,Referral,2025-05-19
+OPP00801,ACC0433,Renewable Project 0801,Closed Won,6393192,100,2026-06-26,Ananya Rao,LinkedIn,2026-02-26
+OPP00802,ACC0192,Renewable Project 0802,Proposal,3527746,40,2026-07-24,Ananya Rao,Cold Call,2025-03-02
+OPP00803,ACC0318,Renewable Project 0803,Proposal,1051125,20,2026-03-08,Kabir Singh,LinkedIn,2025-10-11
+OPP00804,ACC0106,Renewable Project 0804,Prospecting,19413753,60,2026-07-09,Rohan Mehta,Website,2026-11-03
+OPP00805,ACC0363,Renewable Project 0805,Proposal,20025994,80,2026-09-21,Diya Patel,Website,2025-05-10
+OPP00806,ACC0310,Renewable Project 0806,Closed Lost,15025854,0,2026-10-15,Rohan Mehta,Referral,2025-05-16
+OPP00807,ACC0382,Renewable Project 0807,Proposal,19720911,100,2026-02-24,Kabir Singh,Cold Call,2025-09-13
+OPP00808,ACC0233,Renewable Project 0808,Closed Won,18795909,100,2026-06-13,Ananya Rao,Cold Call,2025-05-30
+OPP00809,ACC0265,Renewable Project 0809,Closed Won,9948623,100,2026-05-04,Diya Patel,LinkedIn,2025-11-26
+OPP00810,ACC0344,Renewable Project 0810,Proposal,5504230,100,2026-08-27,Aarav Shah,Referral,2025-09-11
+OPP00811,ACC0037,Renewable Project 0811,Negotiation,4106600,20,2026-03-04,Aarav Shah,Cold Call,2026-11-24
+OPP00812,ACC0305,Renewable Project 0812,Prospecting,13151865,60,2026-05-17,Rohan Mehta,Website,2026-02-07
+OPP00813,ACC0041,Renewable Project 0813,Prospecting,17129110,60,2026-08-19,Ananya Rao,LinkedIn,2026-05-17
+OPP00814,ACC0017,Renewable Project 0814,Prospecting,1658277,40,2026-05-07,Aarav Shah,Partner,2025-05-26
+OPP00815,ACC0344,Renewable Project 0815,Negotiation,11171808,100,2026-03-14,Rohan Mehta,Website,2026-08-15
+OPP00816,ACC0277,Renewable Project 0816,Proposal,6438753,100,2026-02-19,Kabir Singh,Referral,2026-10-10
+OPP00817,ACC0307,Renewable Project 0817,Negotiation,10243200,80,2026-01-26,Rohan Mehta,Cold Call,2025-10-03
+OPP00818,ACC0059,Renewable Project 0818,Proposal,13112632,40,2026-05-29,Rohan Mehta,Website,2026-10-05
+OPP00819,ACC0423,Renewable Project 0819,Proposal,3817945,0,2026-07-16,Rohan Mehta,Partner,2026-03-01
+OPP00820,ACC0183,Renewable Project 0820,Negotiation,3916569,40,2026-11-12,Diya Patel,Partner,2026-01-20
+OPP00821,ACC0041,Renewable Project 0821,Closed Won,20256328,100,2026-08-03,Rohan Mehta,Referral,2026-04-08
+OPP00822,ACC0039,Renewable Project 0822,Prospecting,1298966,60,2026-05-08,Rohan Mehta,Website,2025-03-19
+OPP00823,ACC0397,Renewable Project 0823,Qualification,8070783,40,2026-03-23,Diya Patel,LinkedIn,2026-10-11
+OPP00824,ACC0192,Renewable Project 0824,Closed Won,15761932,100,2026-06-17,Diya Patel,Website,2025-04-06
+OPP00825,ACC0267,Renewable Project 0825,Proposal,8125889,40,2026-10-23,Kabir Singh,Partner,2026-02-17
+OPP00826,ACC0494,Renewable Project 0826,Negotiation,13239157,80,2026-06-10,Ananya Rao,Referral,2026-06-12
+OPP00827,ACC0147,Renewable Project 0827,Proposal,4466794,0,2026-04-08,Aarav Shah,Referral,2025-10-12
+OPP00828,ACC0395,Renewable Project 0828,Proposal,9470915,40,2026-03-23,Aarav Shah,LinkedIn,2026-01-13
+OPP00829,ACC0333,Renewable Project 0829,Prospecting,2339632,80,2026-09-13,Rohan Mehta,Referral,2026-04-11
+OPP00830,ACC0127,Renewable Project 0830,Qualification,8084112,40,2026-09-21,Kabir Singh,Referral,2026-05-15
+OPP00831,ACC0046,Renewable Project 0831,Negotiation,5049412,0,2026-08-28,Rohan Mehta,Referral,2025-12-02
+OPP00832,ACC0045,Renewable Project 0832,Proposal,16340299,40,2026-09-13,Aarav Shah,Referral,2026-08-19
+OPP00833,ACC0001,Renewable Project 0833,Closed Won,12194579,100,2026-06-07,Diya Patel,Referral,2025-01-03
+OPP00834,ACC0168,Renewable Project 0834,Closed Won,24756794,100,2026-09-12,Ananya Rao,Partner,2025-04-06
+OPP00835,ACC0108,Renewable Project 0835,Negotiation,12644997,0,2026-01-12,Kabir Singh,Website,2026-04-15
+OPP00836,ACC0019,Renewable Project 0836,Closed Won,16905065,100,2026-02-16,Diya Patel,Cold Call,2026-10-13
+OPP00837,ACC0332,Renewable Project 0837,Qualification,17339795,80,2026-07-21,Ananya Rao,Referral,2026-11-12
+OPP00838,ACC0072,Renewable Project 0838,Proposal,23834256,10,2026-09-16,Kabir Singh,Cold Call,2026-01-02
+OPP00839,ACC0456,Renewable Project 0839,Closed Won,12712150,100,2026-08-23,Kabir Singh,Cold Call,2025-03-06
+OPP00840,ACC0445,Renewable Project 0840,Proposal,6605421,40,2026-05-04,Aarav Shah,Partner,2026-07-02
+OPP00841,ACC0109,Renewable Project 0841,Negotiation,18591041,80,2026-04-21,Diya Patel,Referral,2026-02-12
+OPP00842,ACC0268,Renewable Project 0842,Qualification,20546136,100,2026-10-26,Kabir Singh,Cold Call,2025-08-12
+OPP00843,ACC0445,Renewable Project 0843,Negotiation,21055820,10,2026-06-30,Kabir Singh,Referral,2026-03-16
+OPP00844,ACC0240,Renewable Project 0844,Closed Won,7683980,100,2026-01-25,Ananya Rao,LinkedIn,2025-08-05
+OPP00845,ACC0417,Renewable Project 0845,Closed Won,18551847,100,2026-01-26,Aarav Shah,LinkedIn,2026-05-22
+OPP00846,ACC0301,Renewable Project 0846,Closed Won,5474369,100,2026-05-25,Rohan Mehta,LinkedIn,2025-10-02
+OPP00847,ACC0090,Renewable Project 0847,Closed Won,5211914,100,2026-09-11,Aarav Shah,Cold Call,2025-11-27
+OPP00848,ACC0103,Renewable Project 0848,Negotiation,14640554,40,2026-11-02,Rohan Mehta,LinkedIn,2025-10-18
+OPP00849,ACC0476,Renewable Project 0849,Negotiation,7845853,100,2026-12-01,Diya Patel,Partner,2025-12-12
+OPP00850,ACC0250,Renewable Project 0850,Prospecting,24678177,20,2026-12-11,Diya Patel,Partner,2026-07-15
+OPP00851,ACC0453,Renewable Project 0851,Proposal,1156395,80,2026-08-29,Kabir Singh,Cold Call,2026-08-15
+OPP00852,ACC0008,Renewable Project 0852,Proposal,16438828,40,2026-05-27,Diya Patel,Referral,2025-05-14
+OPP00853,ACC0153,Renewable Project 0853,Closed Lost,12466847,0,2026-10-02,Kabir Singh,Website,2026-08-03
+OPP00854,ACC0347,Renewable Project 0854,Proposal,15990258,100,2026-01-05,Aarav Shah,Referral,2026-05-12
+OPP00855,ACC0174,Renewable Project 0855,Negotiation,13169342,0,2026-02-25,Diya Patel,Referral,2025-12-18
+OPP00856,ACC0343,Renewable Project 0856,Proposal,12062602,100,2026-08-09,Aarav Shah,Referral,2026-11-30
+OPP00857,ACC0158,Renewable Project 0857,Negotiation,13495626,20,2026-03-10,Aarav Shah,Referral,2025-02-19
+OPP00858,ACC0493,Renewable Project 0858,Closed Won,18971822,100,2026-05-16,Diya Patel,Website,2025-02-17
+OPP00859,ACC0431,Renewable Project 0859,Qualification,8538515,100,2026-07-07,Aarav Shah,LinkedIn,2025-04-12
+OPP00860,ACC0215,Renewable Project 0860,Proposal,21832244,60,2026-07-26,Diya Patel,Referral,2026-10-04
+OPP00861,ACC0177,Renewable Project 0861,Closed Won,10946208,100,2026-07-07,Diya Patel,Partner,2026-04-16
+OPP00862,ACC0175,Renewable Project 0862,Proposal,1220278,100,2026-01-24,Diya Patel,Cold Call,2025-01-17
+OPP00863,ACC0340,Renewable Project 0863,Qualification,9134527,20,2026-07-25,Rohan Mehta,Cold Call,2025-05-08
+OPP00864,ACC0338,Renewable Project 0864,Negotiation,22298729,10,2026-01-27,Aarav Shah,Partner,2025-06-11
+OPP00865,ACC0146,Renewable Project 0865,Closed Won,5255231,100,2026-10-19,Ananya Rao,Referral,2026-03-28
+OPP00866,ACC0450,Renewable Project 0866,Prospecting,3198134,20,2026-10-15,Diya Patel,Website,2026-04-13
+OPP00867,ACC0324,Renewable Project 0867,Closed Won,10948216,100,2026-04-10,Aarav Shah,LinkedIn,2025-01-01
+OPP00868,ACC0478,Renewable Project 0868,Closed Won,1597203,100,2026-07-05,Kabir Singh,Cold Call,2026-03-15
+OPP00869,ACC0161,Renewable Project 0869,Proposal,23693997,40,2026-10-11,Diya Patel,LinkedIn,2025-07-27
+OPP00870,ACC0127,Renewable Project 0870,Closed Lost,9105197,0,2026-05-28,Diya Patel,Website,2025-05-16
+OPP00871,ACC0420,Renewable Project 0871,Closed Won,11031973,100,2026-02-07,Ananya Rao,Cold Call,2026-10-28
+OPP00872,ACC0082,Renewable Project 0872,Closed Won,1437018,100,2026-07-17,Rohan Mehta,LinkedIn,2025-11-06
+OPP00873,ACC0485,Renewable Project 0873,Closed Won,10331345,100,2026-09-16,Rohan Mehta,Website,2025-06-12
+OPP00874,ACC0147,Renewable Project 0874,Prospecting,22124795,60,2026-08-19,Diya Patel,LinkedIn,2025-10-08
+OPP00875,ACC0239,Renewable Project 0875,Qualification,7661979,0,2026-10-09,Aarav Shah,Referral,2025-04-06
+OPP00876,ACC0412,Renewable Project 0876,Proposal,2517357,60,2026-05-24,Kabir Singh,Website,2026-11-02
+OPP00877,ACC0424,Renewable Project 0877,Qualification,2049971,20,2026-11-16,Kabir Singh,LinkedIn,2026-01-05
+OPP00878,ACC0084,Renewable Project 0878,Proposal,9782945,80,2026-12-15,Aarav Shah,Referral,2025-09-14
+OPP00879,ACC0113,Renewable Project 0879,Closed Won,10063081,100,2026-11-09,Diya Patel,Referral,2025-03-26
+OPP00880,ACC0225,Renewable Project 0880,Closed Won,15848260,100,2026-03-02,Kabir Singh,Website,2026-01-16
+OPP00881,ACC0332,Renewable Project 0881,Negotiation,14767702,80,2026-03-07,Rohan Mehta,Partner,2026-11-12
+OPP00882,ACC0378,Renewable Project 0882,Closed Won,12220942,100,2026-02-19,Aarav Shah,Cold Call,2026-10-27
+OPP00883,ACC0243,Renewable Project 0883,Closed Won,823881,100,2026-07-21,Ananya Rao,Website,2025-06-19
+OPP00884,ACC0143,Renewable Project 0884,Proposal,14743529,60,2026-07-11,Diya Patel,Referral,2025-02-23
+OPP00885,ACC0041,Renewable Project 0885,Qualification,9657062,20,2026-06-23,Aarav Shah,Referral,2026-02-10
+OPP00886,ACC0423,Renewable Project 0886,Proposal,23323881,80,2026-10-13,Kabir Singh,Website,2026-10-03
+OPP00887,ACC0258,Renewable Project 0887,Closed Won,22921084,100,2026-07-07,Diya Patel,Partner,2025-11-09
+OPP00888,ACC0447,Renewable Project 0888,Proposal,15329813,20,2026-03-15,Rohan Mehta,Cold Call,2025-08-28
+OPP00889,ACC0285,Renewable Project 0889,Negotiation,14492373,60,2026-04-12,Diya Patel,LinkedIn,2026-03-16
+OPP00890,ACC0105,Renewable Project 0890,Prospecting,7859387,10,2026-11-05,Diya Patel,Website,2026-11-03
+OPP00891,ACC0202,Renewable Project 0891,Closed Won,5502807,100,2026-09-18,Rohan Mehta,Cold Call,2025-04-04
+OPP00892,ACC0450,Renewable Project 0892,Closed Won,20905767,100,2026-07-25,Rohan Mehta,Cold Call,2025-04-08
+OPP00893,ACC0307,Renewable Project 0893,Closed Won,3551394,100,2026-09-14,Diya Patel,Referral,2025-01-02
+OPP00894,ACC0331,Renewable Project 0894,Closed Lost,3077364,0,2026-01-21,Rohan Mehta,LinkedIn,2025-08-07
+OPP00895,ACC0461,Renewable Project 0895,Closed Won,3604513,100,2026-01-24,Aarav Shah,Website,2026-05-04
+OPP00896,ACC0266,Renewable Project 0896,Closed Lost,11074286,0,2026-01-20,Rohan Mehta,Referral,2025-03-21
+OPP00897,ACC0398,Renewable Project 0897,Closed Lost,15069069,0,2026-03-12,Rohan Mehta,Referral,2025-05-16
+OPP00898,ACC0210,Renewable Project 0898,Closed Won,11765421,100,2026-06-20,Diya Patel,Partner,2026-08-31
+OPP00899,ACC0051,Renewable Project 0899,Negotiation,1863560,0,2026-08-31,Aarav Shah,Cold Call,2025-08-20
+OPP00900,ACC0118,Renewable Project 0900,Prospecting,19320889,60,2026-09-23,Ananya Rao,Website,2026-06-16
+OPP00901,ACC0201,Renewable Project 0901,Proposal,20502704,10,2026-08-22,Ananya Rao,Website,2026-11-28
+OPP00902,ACC0377,Renewable Project 0902,Negotiation,3270745,20,2026-03-18,Kabir Singh,Website,2026-04-01
+OPP00903,ACC0039,Renewable Project 0903,Qualification,21671284,20,2026-11-07,Rohan Mehta,Referral,2025-01-10
+OPP00904,ACC0028,Renewable Project 0904,Qualification,20330139,40,2026-09-21,Rohan Mehta,Partner,2025-01-09
+OPP00905,ACC0259,Renewable Project 0905,Closed Lost,22671109,0,2026-03-13,Aarav Shah,LinkedIn,2025-12-18
+OPP00906,ACC0084,Renewable Project 0906,Closed Won,3445741,100,2026-06-17,Ananya Rao,Referral,2025-05-04
+OPP00907,ACC0454,Renewable Project 0907,Closed Won,1085988,100,2026-11-10,Kabir Singh,LinkedIn,2026-03-09
+OPP00908,ACC0155,Renewable Project 0908,Proposal,22131675,20,2026-06-13,Aarav Shah,Partner,2025-05-16
+OPP00909,ACC0117,Renewable Project 0909,Prospecting,8353670,80,2026-03-25,Rohan Mehta,Cold Call,2026-05-05
+OPP00910,ACC0002,Renewable Project 0910,Prospecting,800428,60,2026-07-21,Ananya Rao,Website,2025-03-14
+OPP00911,ACC0093,Renewable Project 0911,Qualification,19116922,60,2026-11-12,Kabir Singh,LinkedIn,2025-08-23
+OPP00912,ACC0166,Renewable Project 0912,Prospecting,10367390,80,2026-06-03,Diya Patel,Referral,2026-01-28
+OPP00913,ACC0387,Renewable Project 0913,Prospecting,4555665,20,2026-10-31,Ananya Rao,LinkedIn,2025-04-02
+OPP00914,ACC0400,Renewable Project 0914,Closed Lost,14559043,0,2026-06-22,Kabir Singh,Cold Call,2025-04-15
+OPP00915,ACC0350,Renewable Project 0915,Closed Won,3139190,100,2026-09-17,Aarav Shah,Website,2025-04-16
+OPP00916,ACC0296,Renewable Project 0916,Qualification,9253281,100,2026-09-18,Diya Patel,LinkedIn,2025-11-17
+OPP00917,ACC0258,Renewable Project 0917,Prospecting,24779154,100,2026-09-30,Kabir Singh,Cold Call,2026-01-12
+OPP00918,ACC0081,Renewable Project 0918,Proposal,7910678,20,2026-09-08,Kabir Singh,Referral,2025-11-03
+OPP00919,ACC0425,Renewable Project 0919,Prospecting,17282874,80,2026-12-29,Rohan Mehta,Partner,2025-05-21
+OPP00920,ACC0268,Renewable Project 0920,Closed Lost,1980283,0,2026-10-16,Ananya Rao,Referral,2026-01-27
+OPP00921,ACC0419,Renewable Project 0921,Proposal,9392693,80,2026-06-03,Rohan Mehta,Website,2025-05-17
+OPP00922,ACC0235,Renewable Project 0922,Proposal,23422516,60,2026-09-01,Diya Patel,Referral,2026-10-19
+OPP00923,ACC0321,Renewable Project 0923,Proposal,22057008,20,2026-01-09,Kabir Singh,Referral,2026-11-25
+OPP00924,ACC0311,Renewable Project 0924,Prospecting,6639690,100,2026-07-08,Rohan Mehta,Referral,2025-05-27
+OPP00925,ACC0301,Renewable Project 0925,Negotiation,7016174,0,2026-06-19,Ananya Rao,Referral,2025-03-12
+OPP00926,ACC0463,Renewable Project 0926,Closed Won,1001993,100,2026-12-11,Diya Patel,Website,2026-06-28
+OPP00927,ACC0474,Renewable Project 0927,Negotiation,15928986,0,2026-02-26,Aarav Shah,Cold Call,2026-07-31
+OPP00928,ACC0357,Renewable Project 0928,Prospecting,17855498,0,2026-08-02,Rohan Mehta,LinkedIn,2025-01-09
+OPP00929,ACC0213,Renewable Project 0929,Negotiation,9110369,10,2026-10-26,Diya Patel,Partner,2026-09-17
+OPP00930,ACC0062,Renewable Project 0930,Negotiation,6865920,10,2026-06-07,Aarav Shah,LinkedIn,2026-10-28
+OPP00931,ACC0049,Renewable Project 0931,Closed Won,15484145,100,2026-12-19,Rohan Mehta,LinkedIn,2025-06-18
+OPP00932,ACC0127,Renewable Project 0932,Proposal,12741356,100,2026-11-19,Diya Patel,Partner,2026-03-27
+OPP00933,ACC0223,Renewable Project 0933,Proposal,24340583,100,2026-01-14,Diya Patel,Website,2025-12-26
+OPP00934,ACC0409,Renewable Project 0934,Negotiation,24386875,100,2026-11-02,Rohan Mehta,Partner,2025-08-07
+OPP00935,ACC0279,Renewable Project 0935,Negotiation,24691214,80,2026-08-31,Diya Patel,Website,2026-10-06
+OPP00936,ACC0408,Renewable Project 0936,Proposal,22492729,60,2026-05-16,Kabir Singh,LinkedIn,2025-06-05
+OPP00937,ACC0294,Renewable Project 0937,Proposal,13802664,100,2026-12-02,Rohan Mehta,Website,2026-02-26
+OPP00938,ACC0284,Renewable Project 0938,Proposal,567942,60,2026-10-24,Diya Patel,Cold Call,2026-09-23
+OPP00939,ACC0277,Renewable Project 0939,Closed Won,20921672,100,2026-10-23,Aarav Shah,Partner,2026-03-30
+OPP00940,ACC0438,Renewable Project 0940,Proposal,587462,0,2026-04-27,Aarav Shah,Cold Call,2025-08-11
+OPP00941,ACC0107,Renewable Project 0941,Closed Lost,22636426,0,2026-01-27,Kabir Singh,LinkedIn,2025-03-30
+OPP00942,ACC0146,Renewable Project 0942,Proposal,20955423,20,2026-10-26,Rohan Mehta,Partner,2025-04-13
+OPP00943,ACC0420,Renewable Project 0943,Closed Lost,9060381,0,2026-09-03,Diya Patel,LinkedIn,2025-05-24
+OPP00944,ACC0099,Renewable Project 0944,Closed Won,2680630,100,2026-03-29,Diya Patel,Cold Call,2025-05-07
+OPP00945,ACC0429,Renewable Project 0945,Proposal,15398443,40,2026-09-26,Aarav Shah,LinkedIn,2026-08-27
+OPP00946,ACC0375,Renewable Project 0946,Closed Won,4813167,100,2026-11-19,Kabir Singh,Partner,2026-01-29
+OPP00947,ACC0073,Renewable Project 0947,Prospecting,7713131,100,2026-11-14,Aarav Shah,Partner,2025-12-26
+OPP00948,ACC0437,Renewable Project 0948,Closed Lost,3045126,0,2026-07-14,Aarav Shah,LinkedIn,2026-03-16
+OPP00949,ACC0486,Renewable Project 0949,Negotiation,7864896,20,2026-03-17,Kabir Singh,Partner,2025-11-19
+OPP00950,ACC0122,Renewable Project 0950,Prospecting,5812632,80,2026-12-15,Rohan Mehta,Partner,2025-05-24
+OPP00951,ACC0030,Renewable Project 0951,Negotiation,23426121,100,2026-05-05,Diya Patel,LinkedIn,2025-09-11
+OPP00952,ACC0188,Renewable Project 0952,Closed Lost,22372924,0,2026-01-17,Rohan Mehta,Cold Call,2025-10-11
+OPP00953,ACC0364,Renewable Project 0953,Prospecting,21293615,10,2026-10-21,Ananya Rao,Partner,2026-10-23
+OPP00954,ACC0354,Renewable Project 0954,Negotiation,19754580,100,2026-12-25,Ananya Rao,Partner,2025-03-28
+OPP00955,ACC0288,Renewable Project 0955,Closed Won,12262246,100,2026-02-26,Ananya Rao,Partner,2025-09-12
+OPP00956,ACC0451,Renewable Project 0956,Closed Won,9329860,100,2026-04-08,Kabir Singh,Partner,2026-07-21
+OPP00957,ACC0195,Renewable Project 0957,Proposal,5832266,40,2026-01-10,Aarav Shah,LinkedIn,2026-09-08
+OPP00958,ACC0156,Renewable Project 0958,Qualification,1152473,20,2026-08-14,Rohan Mehta,Cold Call,2026-09-07
+OPP00959,ACC0172,Renewable Project 0959,Prospecting,17153418,60,2026-06-10,Diya Patel,Cold Call,2026-09-15
+OPP00960,ACC0335,Renewable Project 0960,Negotiation,10813366,10,2026-08-03,Ananya Rao,Website,2025-10-19
+OPP00961,ACC0041,Renewable Project 0961,Proposal,8757150,60,2026-03-19,Rohan Mehta,Partner,2025-01-28
+OPP00962,ACC0063,Renewable Project 0962,Closed Lost,1667158,0,2026-07-31,Ananya Rao,Partner,2026-11-06
+OPP00963,ACC0023,Renewable Project 0963,Prospecting,18863148,20,2026-12-20,Ananya Rao,Website,2025-11-05
+OPP00964,ACC0360,Renewable Project 0964,Negotiation,19699978,40,2026-04-15,Diya Patel,Cold Call,2025-07-30
+OPP00965,ACC0075,Renewable Project 0965,Prospecting,10282514,20,2026-07-30,Kabir Singh,Referral,2026-06-15
+OPP00966,ACC0048,Renewable Project 0966,Qualification,20743650,100,2026-09-14,Aarav Shah,Referral,2026-09-14
+OPP00967,ACC0160,Renewable Project 0967,Proposal,705433,10,2026-11-10,Kabir Singh,Cold Call,2026-06-06
+OPP00968,ACC0313,Renewable Project 0968,Proposal,8728748,60,2026-08-30,Rohan Mehta,Partner,2025-07-13
+OPP00969,ACC0118,Renewable Project 0969,Negotiation,16976990,20,2026-02-01,Kabir Singh,Referral,2026-02-06
+OPP00970,ACC0100,Renewable Project 0970,Closed Lost,18542770,0,2026-12-28,Rohan Mehta,LinkedIn,2025-10-30
+OPP00971,ACC0380,Renewable Project 0971,Negotiation,18611861,20,2026-03-12,Rohan Mehta,LinkedIn,2026-10-24
+OPP00972,ACC0417,Renewable Project 0972,Closed Lost,10085915,0,2026-09-23,Aarav Shah,Website,2025-02-25
+OPP00973,ACC0408,Renewable Project 0973,Closed Won,14179765,100,2026-04-17,Diya Patel,Cold Call,2025-09-03
+OPP00974,ACC0167,Renewable Project 0974,Negotiation,16978652,0,2026-10-15,Aarav Shah,Cold Call,2026-05-22
+OPP00975,ACC0290,Renewable Project 0975,Closed Won,3480786,100,2026-06-16,Kabir Singh,Referral,2026-01-31
+OPP00976,ACC0440,Renewable Project 0976,Negotiation,21703319,10,2026-12-06,Rohan Mehta,Partner,2025-04-26
+OPP00977,ACC0156,Renewable Project 0977,Prospecting,14033030,60,2026-09-02,Ananya Rao,Cold Call,2025-09-04
+OPP00978,ACC0421,Renewable Project 0978,Closed Won,20443619,100,2026-09-27,Ananya Rao,Referral,2026-05-27
+OPP00979,ACC0007,Renewable Project 0979,Prospecting,24666430,0,2026-07-12,Rohan Mehta,Referral,2026-10-16
+OPP00980,ACC0196,Renewable Project 0980,Negotiation,24717331,80,2026-06-10,Aarav Shah,Cold Call,2026-09-01
+OPP00981,ACC0421,Renewable Project 0981,Closed Won,10437202,100,2026-03-30,Diya Patel,Referral,2025-03-14
+OPP00982,ACC0056,Renewable Project 0982,Prospecting,3871420,0,2026-08-24,Aarav Shah,Website,2026-06-25
+OPP00983,ACC0321,Renewable Project 0983,Qualification,15511526,10,2026-09-30,Rohan Mehta,Website,2025-01-13
+OPP00984,ACC0193,Renewable Project 0984,Closed Lost,20970655,0,2026-06-25,Rohan Mehta,Cold Call,2026-01-05
+OPP00985,ACC0047,Renewable Project 0985,Negotiation,15361500,20,2026-10-07,Diya Patel,Partner,2025-11-21
+OPP00986,ACC0148,Renewable Project 0986,Qualification,10534226,20,2026-07-01,Kabir Singh,Website,2025-05-16
+OPP00987,ACC0275,Renewable Project 0987,Negotiation,13278847,0,2026-12-13,Kabir Singh,Website,2026-02-01
+OPP00988,ACC0157,Renewable Project 0988,Negotiation,13934539,10,2026-12-15,Diya Patel,Cold Call,2026-08-06
+OPP00989,ACC0202,Renewable Project 0989,Proposal,1501661,80,2026-11-26,Kabir Singh,LinkedIn,2026-03-07
+OPP00990,ACC0444,Renewable Project 0990,Closed Lost,18141316,0,2026-12-21,Ananya Rao,Referral,2026-01-10
+OPP00991,ACC0402,Renewable Project 0991,Negotiation,8066184,60,2026-05-16,Kabir Singh,Website,2026-07-14
+OPP00992,ACC0476,Renewable Project 0992,Proposal,15198678,40,2026-11-09,Kabir Singh,LinkedIn,2026-12-01
+OPP00993,ACC0419,Renewable Project 0993,Closed Won,18536606,100,2026-09-05,Kabir Singh,Partner,2025-06-26
+OPP00994,ACC0427,Renewable Project 0994,Closed Won,19035094,100,2026-04-09,Ananya Rao,LinkedIn,2026-04-28
+OPP00995,ACC0495,Renewable Project 0995,Prospecting,21739253,80,2026-05-07,Kabir Singh,Cold Call,2025-03-16
+OPP00996,ACC0479,Renewable Project 0996,Qualification,8954225,100,2026-05-23,Ananya Rao,Partner,2025-01-18
+OPP00997,ACC0475,Renewable Project 0997,Qualification,24256056,20,2026-10-13,Diya Patel,Partner,2026-08-25
+OPP00998,ACC0126,Renewable Project 0998,Negotiation,18831269,100,2026-06-02,Aarav Shah,LinkedIn,2025-03-11
+OPP00999,ACC0395,Renewable Project 0999,Negotiation,9731623,100,2026-04-26,Diya Patel,Cold Call,2025-01-15
+OPP01000,ACC0305,Renewable Project 1000,Negotiation,6531328,80,2026-06-02,Aarav Shah,Website,2025-09-26
+OPP01001,ACC0369,Renewable Project 1001,Closed Lost,21497972,0,2026-05-28,Diya Patel,LinkedIn,2025-08-09
+OPP01002,ACC0294,Renewable Project 1002,Closed Won,9984409,100,2026-12-27,Aarav Shah,Website,2025-02-10
+OPP01003,ACC0064,Renewable Project 1003,Prospecting,3077754,80,2026-04-17,Aarav Shah,LinkedIn,2025-03-03
+OPP01004,ACC0325,Renewable Project 1004,Proposal,14325087,20,2026-12-20,Rohan Mehta,Website,2026-02-12
+OPP01005,ACC0392,Renewable Project 1005,Proposal,5203799,0,2026-12-27,Aarav Shah,LinkedIn,2026-06-03
+OPP01006,ACC0418,Renewable Project 1006,Proposal,8601184,60,2026-09-08,Aarav Shah,Partner,2025-10-21
+OPP01007,ACC0176,Renewable Project 1007,Negotiation,12862975,10,2026-06-12,Rohan Mehta,Referral,2026-10-06
+OPP01008,ACC0116,Renewable Project 1008,Closed Won,3989469,100,2026-09-03,Kabir Singh,Partner,2026-05-29
+OPP01009,ACC0440,Renewable Project 1009,Qualification,15969336,20,2026-06-28,Kabir Singh,Website,2026-03-02
+OPP01010,ACC0204,Renewable Project 1010,Negotiation,8892979,20,2026-10-14,Rohan Mehta,Cold Call,2026-03-10
+OPP01011,ACC0486,Renewable Project 1011,Closed Won,19226534,100,2026-05-21,Ananya Rao,Partner,2026-02-16
+OPP01012,ACC0321,Renewable Project 1012,Proposal,22284602,60,2026-05-28,Aarav Shah,Referral,2025-03-26
+OPP01013,ACC0031,Renewable Project 1013,Qualification,14106901,10,2026-03-04,Aarav Shah,Website,2026-10-18
+OPP01014,ACC0388,Renewable Project 1014,Proposal,20121726,0,2026-10-21,Rohan Mehta,Partner,2026-07-04
+OPP01015,ACC0113,Renewable Project 1015,Prospecting,9800788,80,2026-12-13,Rohan Mehta,LinkedIn,2026-07-05
+OPP01016,ACC0365,Renewable Project 1016,Closed Lost,16004666,0,2026-10-06,Ananya Rao,Cold Call,2026-09-23
+OPP01017,ACC0434,Renewable Project 1017,Prospecting,670888,60,2026-07-14,Kabir Singh,Website,2025-06-06
+OPP01018,ACC0325,Renewable Project 1018,Proposal,8545953,20,2026-07-22,Diya Patel,Partner,2025-10-12
+OPP01019,ACC0414,Renewable Project 1019,Proposal,22597306,40,2026-06-26,Kabir Singh,Website,2025-03-27
+OPP01020,ACC0376,Renewable Project 1020,Closed Lost,440285,0,2026-03-16,Aarav Shah,LinkedIn,2025-11-14
+OPP01021,ACC0344,Renewable Project 1021,Qualification,20223915,80,2026-05-29,Rohan Mehta,Referral,2025-03-22
+OPP01022,ACC0443,Renewable Project 1022,Prospecting,2461130,100,2026-01-22,Ananya Rao,Partner,2026-06-08
+OPP01023,ACC0067,Renewable Project 1023,Prospecting,18234955,40,2026-05-28,Kabir Singh,Website,2025-07-28
+OPP01024,ACC0075,Renewable Project 1024,Prospecting,3378411,20,2026-02-10,Ananya Rao,Website,2025-06-09
+OPP01025,ACC0045,Renewable Project 1025,Qualification,5380418,0,2026-06-27,Kabir Singh,Website,2026-07-04
+OPP01026,ACC0260,Renewable Project 1026,Negotiation,13227207,40,2026-08-15,Aarav Shah,Referral,2025-12-01
+OPP01027,ACC0154,Renewable Project 1027,Qualification,19744042,100,2026-12-02,Diya Patel,Website,2026-02-05
+OPP01028,ACC0155,Renewable Project 1028,Prospecting,1738543,10,2026-05-12,Ananya Rao,Cold Call,2026-08-24
+OPP01029,ACC0430,Renewable Project 1029,Closed Won,22880510,100,2026-09-03,Ananya Rao,Cold Call,2026-10-12
+OPP01030,ACC0363,Renewable Project 1030,Proposal,6179191,20,2026-04-20,Diya Patel,Website,2026-10-28
+OPP01031,ACC0448,Renewable Project 1031,Proposal,19729519,80,2026-04-14,Ananya Rao,Cold Call,2026-11-29
+OPP01032,ACC0475,Renewable Project 1032,Qualification,2687587,10,2026-10-03,Ananya Rao,Partner,2026-10-21
+OPP01033,ACC0234,Renewable Project 1033,Closed Lost,6667115,0,2026-05-19,Kabir Singh,Cold Call,2025-03-09
+OPP01034,ACC0051,Renewable Project 1034,Qualification,22614973,10,2026-10-15,Kabir Singh,Website,2025-11-14
+OPP01035,ACC0306,Renewable Project 1035,Closed Won,18138504,100,2026-12-23,Diya Patel,LinkedIn,2026-03-24
+OPP01036,ACC0262,Renewable Project 1036,Closed Won,20325489,100,2026-05-20,Aarav Shah,Partner,2025-09-02
+OPP01037,ACC0315,Renewable Project 1037,Prospecting,10410111,100,2026-03-12,Ananya Rao,Referral,2025-03-01
+OPP01038,ACC0125,Renewable Project 1038,Closed Lost,15692242,0,2026-02-25,Aarav Shah,Website,2025-09-08
+OPP01039,ACC0399,Renewable Project 1039,Qualification,24343575,80,2026-11-12,Diya Patel,Referral,2025-03-30
+OPP01040,ACC0245,Renewable Project 1040,Prospecting,13088405,40,2026-10-28,Diya Patel,LinkedIn,2026-03-21
+OPP01041,ACC0030,Renewable Project 1041,Closed Won,9242719,100,2026-05-03,Kabir Singh,Referral,2025-04-29
+OPP01042,ACC0426,Renewable Project 1042,Closed Won,9791399,100,2026-05-05,Ananya Rao,Website,2026-04-10
+OPP01043,ACC0485,Renewable Project 1043,Negotiation,12549695,20,2026-01-26,Rohan Mehta,Website,2026-09-19
+OPP01044,ACC0122,Renewable Project 1044,Prospecting,23350902,40,2026-12-09,Diya Patel,LinkedIn,2026-09-16
+OPP01045,ACC0125,Renewable Project 1045,Proposal,11082477,20,2026-09-29,Ananya Rao,Website,2025-02-26
+OPP01046,ACC0037,Renewable Project 1046,Closed Won,11197852,100,2026-04-26,Aarav Shah,LinkedIn,2025-11-13
+OPP01047,ACC0170,Renewable Project 1047,Qualification,23621460,0,2026-11-23,Kabir Singh,LinkedIn,2026-11-14
+OPP01048,ACC0124,Renewable Project 1048,Qualification,14061224,60,2026-04-30,Aarav Shah,Website,2026-11-05
+OPP01049,ACC0357,Renewable Project 1049,Prospecting,17858851,20,2026-01-27,Diya Patel,Cold Call,2025-06-29
+OPP01050,ACC0035,Renewable Project 1050,Qualification,1717217,40,2026-02-21,Diya Patel,LinkedIn,2025-05-03
+OPP01051,ACC0087,Renewable Project 1051,Closed Won,2994686,100,2026-07-31,Aarav Shah,Website,2025-01-13
+OPP01052,ACC0134,Renewable Project 1052,Proposal,20257761,60,2026-06-19,Diya Patel,Cold Call,2025-05-21
+OPP01053,ACC0196,Renewable Project 1053,Closed Lost,24605905,0,2026-08-30,Ananya Rao,LinkedIn,2025-01-12
+OPP01054,ACC0274,Renewable Project 1054,Proposal,7807065,80,2026-02-21,Diya Patel,Cold Call,2025-06-17
+OPP01055,ACC0201,Renewable Project 1055,Closed Won,481414,100,2026-12-15,Kabir Singh,Partner,2026-05-24
+OPP01056,ACC0369,Renewable Project 1056,Qualification,13089724,100,2026-03-12,Ananya Rao,Partner,2025-12-22
+OPP01057,ACC0285,Renewable Project 1057,Proposal,16834878,60,2026-01-03,Rohan Mehta,Cold Call,2026-06-20
+OPP01058,ACC0077,Renewable Project 1058,Qualification,2652110,20,2026-10-09,Diya Patel,LinkedIn,2026-06-14
+OPP01059,ACC0059,Renewable Project 1059,Proposal,1893083,0,2026-03-22,Diya Patel,Website,2025-09-23
+OPP01060,ACC0431,Renewable Project 1060,Negotiation,10654334,80,2026-07-28,Kabir Singh,Referral,2025-06-20
+OPP01061,ACC0126,Renewable Project 1061,Closed Lost,12041470,0,2026-12-01,Kabir Singh,Website,2026-01-16
+OPP01062,ACC0500,Renewable Project 1062,Negotiation,5300058,20,2026-09-01,Aarav Shah,Referral,2025-05-10
+OPP01063,ACC0401,Renewable Project 1063,Qualification,271650,20,2026-09-02,Aarav Shah,Referral,2025-10-03
+OPP01064,ACC0109,Renewable Project 1064,Prospecting,1654962,60,2026-11-30,Aarav Shah,LinkedIn,2025-05-01
+OPP01065,ACC0224,Renewable Project 1065,Prospecting,20051062,0,2026-04-13,Kabir Singh,Cold Call,2025-01-31
+OPP01066,ACC0496,Renewable Project 1066,Negotiation,3163293,100,2026-05-28,Aarav Shah,Website,2025-12-10
+OPP01067,ACC0278,Renewable Project 1067,Closed Won,10977797,100,2026-06-14,Aarav Shah,Cold Call,2026-03-16
+OPP01068,ACC0068,Renewable Project 1068,Closed Lost,16059068,0,2026-05-27,Rohan Mehta,Partner,2025-10-06
+OPP01069,ACC0069,Renewable Project 1069,Prospecting,23852903,0,2026-11-27,Aarav Shah,LinkedIn,2026-06-21
+OPP01070,ACC0165,Renewable Project 1070,Proposal,4094328,80,2026-01-31,Diya Patel,LinkedIn,2025-03-07
+OPP01071,ACC0489,Renewable Project 1071,Proposal,24806224,80,2026-02-15,Kabir Singh,Partner,2025-09-27
+OPP01072,ACC0305,Renewable Project 1072,Negotiation,14951106,80,2026-11-30,Ananya Rao,Website,2026-08-14
+OPP01073,ACC0397,Renewable Project 1073,Negotiation,23047226,40,2026-10-21,Rohan Mehta,Partner,2026-10-05
+OPP01074,ACC0162,Renewable Project 1074,Negotiation,7371782,20,2026-04-29,Kabir Singh,Website,2025-03-20
+OPP01075,ACC0365,Renewable Project 1075,Negotiation,12708709,60,2026-10-01,Kabir Singh,Referral,2026-05-24
+OPP01076,ACC0342,Renewable Project 1076,Prospecting,5422886,80,2026-01-20,Diya Patel,LinkedIn,2026-04-12
+OPP01077,ACC0309,Renewable Project 1077,Closed Won,4763207,100,2026-03-31,Aarav Shah,Website,2026-06-08
+OPP01078,ACC0379,Renewable Project 1078,Prospecting,10055301,80,2026-08-02,Diya Patel,Cold Call,2026-01-04
+OPP01079,ACC0343,Renewable Project 1079,Negotiation,18752070,100,2026-04-01,Aarav Shah,Cold Call,2025-02-26
+OPP01080,ACC0435,Renewable Project 1080,Proposal,21723211,20,2026-01-19,Aarav Shah,LinkedIn,2026-05-27
+OPP01081,ACC0387,Renewable Project 1081,Proposal,1258314,0,2026-07-23,Kabir Singh,Partner,2026-08-04
+OPP01082,ACC0042,Renewable Project 1082,Closed Lost,21435824,0,2026-09-11,Aarav Shah,Partner,2025-06-20
+OPP01083,ACC0354,Renewable Project 1083,Closed Won,19520546,100,2026-04-06,Rohan Mehta,Website,2026-01-12
+OPP01084,ACC0416,Renewable Project 1084,Closed Won,23757635,100,2026-05-29,Rohan Mehta,Partner,2025-06-11
+OPP01085,ACC0109,Renewable Project 1085,Proposal,6855949,60,2026-01-20,Rohan Mehta,LinkedIn,2025-09-19
+OPP01086,ACC0051,Renewable Project 1086,Closed Won,21423424,100,2026-01-05,Kabir Singh,Website,2025-04-16
+OPP01087,ACC0250,Renewable Project 1087,Proposal,17738932,0,2026-06-02,Diya Patel,Referral,2026-08-11
+OPP01088,ACC0497,Renewable Project 1088,Closed Won,19794473,100,2026-10-18,Ananya Rao,Partner,2026-11-22
+OPP01089,ACC0341,Renewable Project 1089,Proposal,16732430,60,2026-11-05,Aarav Shah,Partner,2025-04-29
+OPP01090,ACC0430,Renewable Project 1090,Closed Lost,7792242,0,2026-02-24,Ananya Rao,Website,2025-08-22
+OPP01091,ACC0383,Renewable Project 1091,Closed Lost,7609055,0,2026-06-21,Diya Patel,Cold Call,2026-06-06
+OPP01092,ACC0492,Renewable Project 1092,Closed Won,16941493,100,2026-05-26,Diya Patel,Partner,2025-01-03
+OPP01093,ACC0021,Renewable Project 1093,Qualification,18726876,60,2026-08-21,Kabir Singh,LinkedIn,2025-02-15
+OPP01094,ACC0300,Renewable Project 1094,Prospecting,6360845,40,2026-11-25,Rohan Mehta,Partner,2025-01-13
+OPP01095,ACC0139,Renewable Project 1095,Closed Won,17372646,100,2026-10-06,Rohan Mehta,Referral,2025-09-08
+OPP01096,ACC0359,Renewable Project 1096,Qualification,18885061,20,2026-09-26,Diya Patel,Partner,2025-02-17
+OPP01097,ACC0324,Renewable Project 1097,Closed Won,19532581,100,2026-09-10,Kabir Singh,Cold Call,2026-04-29
+OPP01098,ACC0499,Renewable Project 1098,Proposal,10578591,80,2026-03-10,Kabir Singh,Partner,2026-01-08
+OPP01099,ACC0385,Renewable Project 1099,Proposal,15630463,0,2026-09-16,Aarav Shah,Website,2026-01-28
+OPP01100,ACC0092,Renewable Project 1100,Closed Lost,14402098,0,2026-08-28,Rohan Mehta,Partner,2025-06-03
+OPP01101,ACC0447,Renewable Project 1101,Negotiation,23339595,80,2026-05-20,Diya Patel,Cold Call,2025-07-03
+OPP01102,ACC0280,Renewable Project 1102,Negotiation,8385340,80,2026-04-09,Ananya Rao,Website,2025-02-06
+OPP01103,ACC0125,Renewable Project 1103,Negotiation,1097405,80,2026-02-27,Rohan Mehta,LinkedIn,2026-07-21
+OPP01104,ACC0483,Renewable Project 1104,Proposal,14277591,10,2026-06-19,Aarav Shah,Website,2026-11-03
+OPP01105,ACC0397,Renewable Project 1105,Closed Won,10930555,100,2026-03-25,Kabir Singh,Referral,2026-03-06
+OPP01106,ACC0111,Renewable Project 1106,Qualification,15758918,0,2026-08-23,Diya Patel,Website,2025-08-18
+OPP01107,ACC0354,Renewable Project 1107,Closed Lost,17260678,0,2026-11-28,Rohan Mehta,LinkedIn,2025-11-26
+OPP01108,ACC0139,Renewable Project 1108,Closed Won,6592869,100,2026-05-12,Ananya Rao,Partner,2025-09-12
+OPP01109,ACC0484,Renewable Project 1109,Qualification,20013284,40,2026-04-06,Aarav Shah,Website,2026-03-03
+OPP01110,ACC0435,Renewable Project 1110,Closed Won,18996137,100,2026-01-08,Aarav Shah,Website,2025-11-24
+OPP01111,ACC0273,Renewable Project 1111,Negotiation,3651447,80,2026-06-22,Rohan Mehta,Website,2025-10-05
+OPP01112,ACC0099,Renewable Project 1112,Qualification,11288804,0,2026-06-01,Ananya Rao,Website,2025-03-21
+OPP01113,ACC0252,Renewable Project 1113,Closed Lost,12426872,0,2026-10-18,Aarav Shah,LinkedIn,2026-08-09
+OPP01114,ACC0338,Renewable Project 1114,Prospecting,22542544,0,2026-12-12,Diya Patel,Cold Call,2026-01-17
+OPP01115,ACC0104,Renewable Project 1115,Qualification,12338965,80,2026-04-09,Aarav Shah,Cold Call,2025-05-03
+OPP01116,ACC0214,Renewable Project 1116,Proposal,16900902,20,2026-03-31,Ananya Rao,Website,2026-05-30
+OPP01117,ACC0249,Renewable Project 1117,Proposal,22397135,10,2026-11-09,Kabir Singh,LinkedIn,2026-11-21
+OPP01118,ACC0152,Renewable Project 1118,Negotiation,18791910,60,2026-11-24,Kabir Singh,LinkedIn,2025-02-23
+OPP01119,ACC0250,Renewable Project 1119,Closed Won,23498746,100,2026-07-27,Rohan Mehta,Website,2025-07-03
+OPP01120,ACC0275,Renewable Project 1120,Negotiation,18834470,20,2026-08-07,Ananya Rao,Referral,2025-08-17
+OPP01121,ACC0165,Renewable Project 1121,Negotiation,13489647,80,2026-09-21,Aarav Shah,Website,2026-06-13
+OPP01122,ACC0487,Renewable Project 1122,Prospecting,5252828,10,2026-06-17,Aarav Shah,Referral,2025-02-17
+OPP01123,ACC0341,Renewable Project 1123,Proposal,381562,60,2026-02-14,Kabir Singh,Website,2026-02-15
+OPP01124,ACC0008,Renewable Project 1124,Qualification,22931430,10,2026-07-25,Kabir Singh,Referral,2025-03-12
+OPP01125,ACC0284,Renewable Project 1125,Qualification,7183966,60,2026-12-09,Diya Patel,Referral,2026-04-22
+OPP01126,ACC0005,Renewable Project 1126,Negotiation,22617456,80,2026-02-18,Kabir Singh,Website,2025-10-17
+OPP01127,ACC0145,Renewable Project 1127,Qualification,13091272,100,2026-04-05,Diya Patel,Referral,2025-11-15
+OPP01128,ACC0101,Renewable Project 1128,Qualification,15289078,60,2026-03-13,Aarav Shah,Partner,2025-12-02
+OPP01129,ACC0164,Renewable Project 1129,Qualification,11032554,100,2026-09-02,Diya Patel,Cold Call,2025-03-30
+OPP01130,ACC0374,Renewable Project 1130,Closed Lost,610306,0,2026-06-15,Diya Patel,LinkedIn,2026-07-21
+OPP01131,ACC0147,Renewable Project 1131,Closed Lost,7815991,0,2026-05-08,Rohan Mehta,Referral,2026-04-13
+OPP01132,ACC0064,Renewable Project 1132,Negotiation,19751490,80,2026-01-04,Kabir Singh,Referral,2025-01-09
+OPP01133,ACC0091,Renewable Project 1133,Closed Lost,14291769,0,2026-05-14,Diya Patel,LinkedIn,2026-01-13
+OPP01134,ACC0117,Renewable Project 1134,Closed Won,18621718,100,2026-07-16,Aarav Shah,Referral,2025-07-25
+OPP01135,ACC0354,Renewable Project 1135,Negotiation,18515519,20,2026-05-01,Ananya Rao,LinkedIn,2025-10-26
+OPP01136,ACC0267,Renewable Project 1136,Prospecting,6232547,80,2026-08-17,Diya Patel,Website,2026-08-01
+OPP01137,ACC0310,Renewable Project 1137,Closed Won,17545706,100,2026-05-17,Kabir Singh,Partner,2025-11-08
+OPP01138,ACC0173,Renewable Project 1138,Closed Won,14637845,100,2026-06-18,Rohan Mehta,Partner,2026-09-30
+OPP01139,ACC0047,Renewable Project 1139,Negotiation,10712554,80,2026-06-04,Aarav Shah,Cold Call,2025-09-06
+OPP01140,ACC0140,Renewable Project 1140,Closed Won,11198852,100,2026-10-26,Rohan Mehta,Referral,2026-04-21
+OPP01141,ACC0246,Renewable Project 1141,Proposal,21256444,100,2026-10-21,Ananya Rao,Cold Call,2026-01-13
+OPP01142,ACC0149,Renewable Project 1142,Closed Won,2153124,100,2026-01-06,Diya Patel,Website,2026-08-29
+OPP01143,ACC0246,Renewable Project 1143,Closed Lost,3042537,0,2026-05-14,Diya Patel,Partner,2026-05-21
+OPP01144,ACC0395,Renewable Project 1144,Proposal,23282103,100,2026-12-01,Kabir Singh,Website,2025-07-20
+OPP01145,ACC0487,Renewable Project 1145,Closed Won,3397887,100,2026-07-04,Diya Patel,Website,2026-07-14
+OPP01146,ACC0476,Renewable Project 1146,Proposal,23891900,80,2026-12-21,Aarav Shah,Referral,2025-09-09
+OPP01147,ACC0005,Renewable Project 1147,Negotiation,16582364,10,2026-05-01,Ananya Rao,Website,2025-06-04
+OPP01148,ACC0465,Renewable Project 1148,Closed Won,13303104,100,2026-02-01,Rohan Mehta,Partner,2025-01-07
+OPP01149,ACC0184,Renewable Project 1149,Prospecting,1837542,10,2026-12-08,Ananya Rao,Cold Call,2026-02-24
+OPP01150,ACC0020,Renewable Project 1150,Negotiation,20889379,80,2026-03-02,Diya Patel,Partner,2025-01-25
+OPP01151,ACC0425,Renewable Project 1151,Qualification,15370484,40,2026-08-27,Rohan Mehta,Referral,2025-08-27
+OPP01152,ACC0046,Renewable Project 1152,Negotiation,24772485,20,2026-06-07,Kabir Singh,Partner,2026-07-09
+OPP01153,ACC0012,Renewable Project 1153,Proposal,21883652,40,2026-03-23,Ananya Rao,LinkedIn,2025-12-21
+OPP01154,ACC0070,Renewable Project 1154,Closed Won,24084000,100,2026-07-27,Rohan Mehta,Cold Call,2026-10-14
+OPP01155,ACC0017,Renewable Project 1155,Prospecting,13408337,0,2026-12-18,Rohan Mehta,LinkedIn,2025-01-10
+OPP01156,ACC0371,Renewable Project 1156,Negotiation,6484408,100,2026-09-15,Rohan Mehta,LinkedIn,2025-12-10
+OPP01157,ACC0147,Renewable Project 1157,Qualification,17651989,0,2026-12-27,Aarav Shah,Referral,2025-01-02
+OPP01158,ACC0154,Renewable Project 1158,Closed Won,7831002,100,2026-06-09,Ananya Rao,Website,2026-11-05
+OPP01159,ACC0304,Renewable Project 1159,Closed Lost,19044744,0,2026-12-20,Rohan Mehta,LinkedIn,2026-01-21
+OPP01160,ACC0108,Renewable Project 1160,Closed Lost,1928332,0,2026-03-02,Ananya Rao,Partner,2025-11-11
+OPP01161,ACC0236,Renewable Project 1161,Closed Won,1252021,100,2026-11-24,Rohan Mehta,Website,2025-04-17
+OPP01162,ACC0308,Renewable Project 1162,Closed Won,23319573,100,2026-06-01,Kabir Singh,Partner,2025-07-30
+OPP01163,ACC0352,Renewable Project 1163,Qualification,2435132,20,2026-07-08,Kabir Singh,Partner,2026-06-27
+OPP01164,ACC0070,Renewable Project 1164,Qualification,13622225,60,2026-11-11,Kabir Singh,Website,2025-09-01
+OPP01165,ACC0183,Renewable Project 1165,Proposal,17319223,100,2026-04-24,Diya Patel,Website,2026-03-06
+OPP01166,ACC0250,Renewable Project 1166,Closed Won,15696786,100,2026-04-23,Rohan Mehta,Partner,2026-05-19
+OPP01167,ACC0228,Renewable Project 1167,Closed Lost,11134598,0,2026-03-10,Diya Patel,Referral,2025-03-03
+OPP01168,ACC0102,Renewable Project 1168,Qualification,15446020,20,2026-09-02,Ananya Rao,Cold Call,2025-05-26
+OPP01169,ACC0075,Renewable Project 1169,Closed Lost,12703218,0,2026-03-20,Diya Patel,Cold Call,2025-10-14
+OPP01170,ACC0417,Renewable Project 1170,Negotiation,23805735,10,2026-08-21,Ananya Rao,Referral,2025-04-06
+OPP01171,ACC0446,Renewable Project 1171,Negotiation,3178785,0,2026-11-07,Ananya Rao,Website,2025-02-14
+OPP01172,ACC0216,Renewable Project 1172,Qualification,15181903,60,2026-07-11,Ananya Rao,Partner,2025-08-26
+OPP01173,ACC0407,Renewable Project 1173,Prospecting,15955328,20,2026-08-01,Diya Patel,Cold Call,2026-06-17
+OPP01174,ACC0399,Renewable Project 1174,Negotiation,10008579,60,2026-12-26,Rohan Mehta,Partner,2026-02-27
+OPP01175,ACC0411,Renewable Project 1175,Negotiation,5041164,80,2026-10-09,Diya Patel,Referral,2026-01-17
+OPP01176,ACC0203,Renewable Project 1176,Qualification,1862119,40,2026-08-30,Rohan Mehta,Partner,2026-04-15
+OPP01177,ACC0192,Renewable Project 1177,Negotiation,24954748,10,2026-10-03,Rohan Mehta,Referral,2025-03-28
+OPP01178,ACC0249,Renewable Project 1178,Closed Won,15766706,100,2026-12-07,Ananya Rao,Website,2026-08-18
+OPP01179,ACC0499,Renewable Project 1179,Closed Won,6527120,100,2026-04-22,Diya Patel,Referral,2025-04-08
+OPP01180,ACC0242,Renewable Project 1180,Closed Lost,4466803,0,2026-05-07,Rohan Mehta,Referral,2026-06-02
+OPP01181,ACC0465,Renewable Project 1181,Proposal,9265448,40,2026-12-15,Kabir Singh,Cold Call,2025-05-17
+OPP01182,ACC0179,Renewable Project 1182,Qualification,10272832,40,2026-11-02,Rohan Mehta,Partner,2026-10-15
+OPP01183,ACC0437,Renewable Project 1183,Closed Won,10085003,100,2026-02-11,Kabir Singh,Cold Call,2026-02-08
+OPP01184,ACC0462,Renewable Project 1184,Proposal,19610893,0,2026-09-27,Diya Patel,LinkedIn,2025-03-18
+OPP01185,ACC0219,Renewable Project 1185,Prospecting,9510513,10,2026-08-17,Diya Patel,Referral,2026-08-30
+OPP01186,ACC0082,Renewable Project 1186,Qualification,393704,0,2026-09-28,Diya Patel,LinkedIn,2026-08-05
+OPP01187,ACC0092,Renewable Project 1187,Proposal,15616031,20,2026-12-27,Rohan Mehta,Cold Call,2025-03-05
+OPP01188,ACC0435,Renewable Project 1188,Qualification,13973361,10,2026-07-05,Aarav Shah,Partner,2026-03-22
+OPP01189,ACC0175,Renewable Project 1189,Qualification,8704364,100,2026-02-09,Rohan Mehta,Cold Call,2026-11-10
+OPP01190,ACC0239,Renewable Project 1190,Qualification,23758882,60,2026-10-16,Rohan Mehta,Partner,2025-05-14
+OPP01191,ACC0260,Renewable Project 1191,Prospecting,16173094,80,2026-02-27,Ananya Rao,Partner,2025-08-31
+OPP01192,ACC0391,Renewable Project 1192,Negotiation,10005672,10,2026-02-01,Ananya Rao,Website,2025-10-26
+OPP01193,ACC0365,Renewable Project 1193,Negotiation,24919000,0,2026-10-08,Rohan Mehta,Referral,2025-09-25
+OPP01194,ACC0163,Renewable Project 1194,Negotiation,8025872,80,2026-09-16,Kabir Singh,Cold Call,2025-11-19
+OPP01195,ACC0048,Renewable Project 1195,Qualification,4964386,20,2026-04-14,Ananya Rao,Partner,2026-02-07
+OPP01196,ACC0329,Renewable Project 1196,Qualification,2646640,0,2026-10-21,Rohan Mehta,Cold Call,2025-12-01
+OPP01197,ACC0328,Renewable Project 1197,Negotiation,13876273,60,2026-10-02,Aarav Shah,Cold Call,2025-11-22
+OPP01198,ACC0116,Renewable Project 1198,Negotiation,6625247,20,2026-03-18,Kabir Singh,Partner,2026-04-09
+OPP01199,ACC0429,Renewable Project 1199,Proposal,14561147,60,2026-03-26,Diya Patel,LinkedIn,2025-10-06
+OPP01200,ACC0337,Renewable Project 1200,Proposal,7244791,60,2026-06-17,Rohan Mehta,Referral,2025-08-28
